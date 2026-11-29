@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-23",
+  "syncedAt": "2026-11-30T04:56:52+08:00",
+  "dataSource": "collection://18356b95-d3f2-4d4a-a4da-8dabcd6c7056",
+  "counts": {
+    "publicArt": 20,
+    "competitions": 5,
+    "exhibitions": 5,
+    "total": 30,
+    "uniqueDedupeKeys": 30
+  },
+  "imageValidation": {
+    "visibleImageBlocks": 30,
+    "pageCovers": 30,
+    "personalPhotoUrls": 30,
+    "classicImageUrls": 30,
+    "readBackPages": 30,
+    "failures": []
+  },
+  "notes": [
+    "Notion 寫入前查詢 2026-11-23 無既有紀錄。",
+    "公共藝術、公開徵件與國際展覽保持三條獨立資料流。",
+    "所有圖片均使用同源 GitHub Pages JPEG；頁面內含可見圖片區塊並設定同源封面。"
+  ]
+}
