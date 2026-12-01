@@ -10,6 +10,19 @@ BASE = "https://yingchenghuang.github.io/desktop-tutorial/"
 REPORT = {"base": BASE, "endpoints": {}, "imagesSample": [], "browser": {}}
 FAILURES = []
 
+def wait_for_archive(page, url):
+    """Retry a failed document/asset load once, retaining useful diagnostics."""
+    errors=[]
+    page.on('pageerror', lambda error: errors.append(str(error)))
+    for attempt in range(2):
+        page.goto(url, wait_until='domcontentloaded', timeout=70000)
+        try:
+            page.wait_for_function("()=>document.querySelector('#resultCount') && /顯示/.test(document.querySelector('#resultCount').textContent)", timeout=120000)
+            return
+        except Exception:
+            print('ARCHIVE_LOAD_RETRY '+json.dumps({'attempt':attempt+1,'url':url,'pageErrors':errors,'body':page.locator('body').inner_text()[:600]},ensure_ascii=False),flush=True)
+            if attempt: raise
+
 def get(path, expect_json=False, attempts=5):
     last = None
     for n in range(attempts):
@@ -362,8 +375,7 @@ def check_november_21_update():
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True,args=['--no-sandbox'])
         page = browser.new_page(viewport={'width':1360,'height':950})
-        page.goto(BASE+'?verify=20261121-daily-photos-r151',wait_until='domcontentloaded',timeout=70000)
-        page.wait_for_function("()=>/顯示/.test(document.querySelector('#resultCount').textContent)",timeout=120000)
+        wait_for_archive(page, BASE+'?verify=20261121-daily-photos-r151')
         for item in records:
             card = page.locator('#grid [data-id="'+item['id']+'"]')
             assert card.count() == 1, item['id']+' missing or duplicated'
@@ -400,8 +412,7 @@ def check_latest_daily_images(art, active):
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True, args=['--no-sandbox'])
         page = browser.new_page(viewport={'width':1360, 'height':950})
-        page.goto(BASE + '?verify=' + stamp, wait_until='domcontentloaded', timeout=70000)
-        page.wait_for_function("()=>/顯示/.test(document.querySelector('#resultCount').textContent)", timeout=120000)
+        wait_for_archive(page, BASE + '?verify=' + stamp)
         for item in records:
             card = page.locator('#grid [data-id="' + item['id'] + '"]')
             assert card.count() == 1, item['id'] + ' missing or duplicated'

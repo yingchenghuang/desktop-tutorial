@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-01",
+  "reason": "跨語言／跨出版者同案不算新增；既有歷史個案保留，今日六筆替換成未收錄案例，本次Notion頁面原地更正。",
+  "replaced": [
+    {
+      "id": "public-art-2026-12-01-01",
+      "oldName": "01｜Regula Dettwiler｜Catching Fire",
+      "oldKey": "art:source:en/project/1145/catching-fire",
+      "newName": "01｜Azra Akšamija｜Geschichtete Erinnerungen (Layered Memories)",
+      "newKey": "art:source:en/project/1156/geschichtete-erinnerungen-layered-memories"
+    },
+    {
+      "id": "public-art-2026-12-01-02",
+      "oldName": "02｜Tracing Spaces（Michael Hieslmair／Michael Zinganel）｜Bus Stop Orth",
+      "oldKey": "art:source:en/project/1155/bus-stop-orth",
+      "newName": "02｜Kris Lemsalu｜DOORA",
+      "newKey": "art:source:en/project/1061/lemsalu-kris-doora"
+    },
+    {
+      "id": "public-art-2026-12-01-03",
+      "oldName": "03｜Folke Köbberling｜Wolldach",
+      "oldKey": "art:source:en/project/1151/wolldach",
+      "newName": "03｜Gerhard Kohlbauer｜Membrane",
+      "newKey": "art:source:en/project/60/membrane"
+    },
+    {
+      "id": "public-art-2026-12-01-04",
+      "oldName": "04｜Siggi Hofer｜Inventar 3",
+      "oldKey": "art:source:en/project/1146/inventar-3",
+      "newName": "04｜Eichinger Oder Knechtl｜Noise Barrier in Krems-Landersdorf",
+      "newKey": "art:source:en/project/48/noise-barrier-in-krems-landersdorf"
+    },
+    {
+      "id": "exhibition-gn-20261201-03",
+      "oldName": "03｜Andrius Arutiunian｜They Tried to Count Us",
+      "oldKey": "exhibition:whats-on/andrius-arutiunian-they-tried-to-count-us",
+      "newName": "03｜Jockum Nordström｜Hålet i väggen",
+      "newKey": "exhibition:exhibitions/409-jockum-nordstrom-halet-i-vaggen"
+    },
+    {
+      "id": "public-art-2026-12-01-05",
+      "oldName": "05｜Wendelin Pressl｜Land in Sicht – the RelationShips from Himberg",
+      "oldKey": "art:source:en/project/1134/land-in-sicht-die-relationships-von-himberg",
+      "newName": "05｜Kateřina Šedá｜Herzlich willkommen!",
+      "newKey": "art:source:en/project/1055/herzlich-willkommen"
+    }
+  ]
+}

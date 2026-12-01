@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "generatedAt": "2026-12-01T19:18:27+08:00",
-  "status": "prepared; live browser and Notion verification pending",
+  "status": "published and Notion verified; live browser verification pending",
   "publicArt": {
     "total": 20,
     "distribution": {
@@ -45,5 +45,12 @@
   "sourceScan": {
     "readable": 15,
     "blocked": 12
+  },
+  "notion": {
+    "created": 30,
+    "nativeImages": 30,
+    "covers": 30,
+    "twoImageUrlProperties": 30,
+    "existingDeadlineAndScreenshotRepair": 1
   }
 }
