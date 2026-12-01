@@ -1,6 +1,6 @@
 {
-  "version": "20261121-daily-photos-r151",
-  "updated": "2026-11-21",
+  "version": "20261201-daily-photos-r154",
+  "updated": "2026-12-01",
   "scope": "三個新增研究來源的11個案例，另連結今日已收錄的4件紐西蘭作品。只有可核實場址座標者標點。 另加入使用者指定之法國長頸鹿幼兒園，依官方專案導航地址定位。 11月21日增加5件已核對紐西蘭典藏座標。",
   "attribution": "© OpenStreetMap contributors",
   "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
@@ -524,12 +524,137 @@
         }
       ],
       "archived": false
+    },
+    {
+      "id": "public-art-2026-12-01-11",
+      "name": "11｜Pat Hanly｜The Seven Ages of Man",
+      "country": "紐西蘭 / Auckland",
+      "cityKeywords": [
+        "Auckland",
+        "奧克蘭"
+      ],
+      "originalDate": "1975",
+      "updated": "2026-12-01",
+      "comment": "七幅畫分布於醫學院電梯廳的不同樓層，把人生階段融入建築垂直移動與每日等候之中。原作年保持1975，不以本次查核日期改寫。",
+      "website": "https://publicart.nz/artworks/pat-hanly-1975",
+      "accessNote": "官方典藏頁目前仍列此作品；室內、校園及照護設施依管理規則進入，永久典藏不代表今日開放或互動機構持續運作。",
+      "locations": [
+        {
+          "lat": -36.86160984406452,
+          "lon": 174.76946210908645,
+          "label": "The elevator lobbies over 7 stories of the building (Basement to Level 5), Building 505, Grafton Campus, University of Auckland, Tāmaki Makaurau Auckland",
+          "coordinateSource": "https://publicart.nz/artworks/pat-hanly-1975",
+          "accuracy": "官方典藏個案頁當前場址座標，非作品基礎測量",
+          "checkedAt": "2026-12-01"
+        }
+      ],
+      "archived": false
+    },
+    {
+      "id": "public-art-2026-12-01-12",
+      "name": "12｜Marté Szirmay｜Sculpture",
+      "country": "紐西蘭 / Dunedin",
+      "cityKeywords": [
+        "Dunedin",
+        "但尼丁"
+      ],
+      "originalDate": "1975",
+      "updated": "2026-12-01",
+      "comment": "為奧塔哥大學醫學院百年而作，以摺面金屬建立抽象體積。2006年從原地面位置移到建築外牆，場址高度的改變也改變觀者對重量與尺度的感受。",
+      "website": "https://publicart.nz/artworks/marte-szirmay-1975",
+      "accessNote": "官方典藏頁目前仍列此作品；室內、校園及照護設施依管理規則進入，永久典藏不代表今日開放或互動機構持續運作。",
+      "locations": [
+        {
+          "lat": -45.86841698491311,
+          "lon": 170.50829975135318,
+          "label": "Wall of School of Medicine building, Cnr Great King and Frederick Sts, University of Otago, Main Campus, North Dunedin, Ōtepoti Dunedin",
+          "coordinateSource": "https://publicart.nz/artworks/marte-szirmay-1975",
+          "accuracy": "官方典藏個案頁當前場址座標，非作品基礎測量",
+          "checkedAt": "2026-12-01"
+        }
+      ],
+      "archived": false
+    },
+    {
+      "id": "public-art-2026-12-01-13",
+      "name": "13｜John Drawbridge｜Untitled [Beehive Mural]",
+      "country": "紐西蘭 / Wellington",
+      "cityKeywords": [
+        "Wellington",
+        "威靈頓"
+      ],
+      "originalDate": "1975–1976",
+      "updated": "2026-12-01",
+      "comment": "沿國會蜂巢大樓宴會廳內核展開的立體壁畫，以折面使影像隨行進方向改變。1973委託、1975至1976安裝，色彩與建築曲面共同回應紐西蘭地景。",
+      "website": "https://publicart.nz/artworks/john-drawbridge-1975",
+      "accessNote": "國會建築內部；依國會參訪與安檢規定，不能視為自由入場。",
+      "locations": [
+        {
+          "lat": -41.278549670662024,
+          "lon": 174.77679701265896,
+          "label": "Banquet Hall, Ground Floor, The Executive Wing (Beehive), Parliament, Pipitea, Te Whanganui-a-Tara Wellington",
+          "coordinateSource": "https://publicart.nz/artworks/john-drawbridge-1975",
+          "accuracy": "官方典藏個案頁當前場址座標，非作品基礎測量",
+          "checkedAt": "2026-12-01"
+        }
+      ],
+      "archived": false
+    },
+    {
+      "id": "public-art-2026-12-01-14",
+      "name": "14｜Greer Twiss｜Link",
+      "country": "紐西蘭 / Auckland",
+      "cityKeywords": [
+        "Auckland",
+        "奧克蘭"
+      ],
+      "originalDate": "1976",
+      "updated": "2026-12-01",
+      "comment": "原與地面及牆面共同安裝，現以壁掛形式陳列於醫學院。金屬的平面、輪廓和空隙構成抽象關係，並保留安裝方式變動的歷史。",
+      "website": "https://publicart.nz/artworks/greer-twiss-1976",
+      "accessNote": "官方典藏頁目前仍列此作品；室內、校園及照護設施依管理規則進入，永久典藏不代表今日開放或互動機構持續運作。",
+      "locations": [
+        {
+          "lat": -36.86127721097022,
+          "lon": 174.76909310526662,
+          "label": "Level 1, Building 505, Medical School, University Auckland, Grafton, Tāmaki Makaurau Auckland",
+          "coordinateSource": "https://publicart.nz/artworks/greer-twiss-1976",
+          "accuracy": "官方典藏個案頁當前場址座標，非作品基礎測量",
+          "checkedAt": "2026-12-01"
+        }
+      ],
+      "archived": false
+    },
+    {
+      "id": "public-art-2026-12-01-15",
+      "name": "15｜Shona McFarlane（製作 Roy Miller／Miller Studios）｜The Rainbow",
+      "country": "紐西蘭 / Auckland",
+      "cityKeywords": [
+        "Auckland",
+        "奧克蘭"
+      ],
+      "originalDate": "1976",
+      "updated": "2026-12-01",
+      "comment": "約12乘4公尺的彩繪玻璃將彩虹、港灣與晝夜地景帶入商場中庭。日光把色彩投向地面與柱面，讓觀看從窗面延伸為可被身體穿行的光色場。",
+      "website": "https://publicart.nz/artworks/shona-mcfarlane-1976",
+      "accessNote": "官方典藏頁目前仍列此作品；室內、校園及照護設施依管理規則進入，永久典藏不代表今日開放或互動機構持續運作。",
+      "locations": [
+        {
+          "lat": -36.9912102,
+          "lon": 174.8822355,
+          "label": "Mezzanine level, main food court atrium, Westfield Manukau City Mall, Tāmaki Makaurau Auckland",
+          "coordinateSource": "https://publicart.nz/artworks/shona-mcfarlane-1976",
+          "accuracy": "官方典藏個案頁當前場址座標，非作品基礎測量",
+          "checkedAt": "2026-12-01"
+        }
+      ],
+      "archived": false
     }
   ],
   "stats": {
-    "catalogWorks": 21,
-    "locatedWorks": 16,
+    "catalogWorks": 26,
+    "locatedWorks": 21,
     "pendingWorks": 5,
-    "locations": 20
+    "locations": 25
   }
 }

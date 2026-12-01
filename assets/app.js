@@ -497,6 +497,9 @@
     var maintenanceDate = versionDate(META.backfillVersion) || displayDate(META.generatedAt);
     $('#latestMeta').textContent = '最新情報日期 ' + displayDate(latestInfo) +
       ' · 最近維護 ' + maintenanceDate + ' · 顯示最新 ' + dynamics.length + ' 筆，點按開啟詳情。';
+    if (Array.isArray(META.pendingDates) && META.pendingDates.length) {
+      $('#latestMeta').textContent += ' 逐日待補 ' + META.pendingDates[0] + ' 至 ' + META.pendingDates[META.pendingDates.length - 1] + '（' + META.pendingDates.length + '日）。';
+    }
     var items = dynamics.map(function (e) {
       return '<button class="tk-item" data-id="' + esc(e.id) + '">' +
         '<span class="tk-tag">情報 ' + esc(e.rank || '·') + '</span>' +

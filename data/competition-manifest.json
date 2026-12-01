@@ -1,25 +1,46 @@
 {
-  "version": "20261123-backfill-photos-r153",
-  "generatedAt": "2026-11-29T05:00:00+08:00",
+  "version": "20261201-daily-photos-r154",
+  "generatedAt": "2026-12-01T19:18:27+08:00",
   "files": [
     "competitions.json"
   ],
-  "activeEntries": 127,
+  "activeEntries": 107,
   "addedToday": 5,
   "addedThisRun": 5,
-  "expiredRemoved": 5,
+  "expiredRemoved": 17,
   "expiredRemovedIds": [
-    "competition-2026-11-19-05",
-    "competition-2026-11-14-01",
-    "competition-2026-10-12-03",
-    "competition-2026-11-03-04",
-    "competition-2026-10-20-02"
+    "competition-2026-11-13-01",
+    "competition-2026-11-12-03",
+    "competition-2026-11-10-01",
+    "competition-2026-10-18-04",
+    "competition-2026-10-18-05",
+    "competition-2026-10-15-04",
+    "competition-2026-10-12-04",
+    "competition-2026-09-27-05",
+    "competition-2026-09-06-04",
+    "competition-2026-10-20-01",
+    "competition-2026-11-01-01",
+    "competition-2026-11-02-05",
+    "competition-2026-11-03-02",
+    "competition-2026-11-03-03",
+    "competition-2026-11-15-03",
+    "competition-2026-11-18-01",
+    "competition-2026-11-23-02"
   ],
-  "duplicateRemoved": 0,
-  "duplicateRemovedIds": [],
+  "duplicateRemoved": 8,
+  "duplicateRemovedIds": [
+    "competition-2026-11-22-05",
+    "competition-2026-11-13-04",
+    "competition-2026-11-09-02",
+    "competition-2026-11-07-04",
+    "competition-2026-11-06-02",
+    "competition-2026-11-04-01",
+    "competition-2026-11-01-05",
+    "competition-2026-10-04-05"
+  ],
   "counts": {
-    "total": 127,
-    "active": 127
+    "total": 107,
+    "active": 107
   },
   "germanAddedToday": 0,
   "scopeRemoved": 0,

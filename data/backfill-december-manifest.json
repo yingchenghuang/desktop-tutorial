@@ -1,0 +1,24 @@
+{
+  "version": "20261201-daily-photos-r154",
+  "generatedAt": "2026-12-01T19:18:27+08:00",
+  "files": [
+    "backfill-december-20261201.json"
+  ],
+  "totalEntries": 20,
+  "addedToday": 20,
+  "counts": {
+    "current": 10,
+    "globalClassic": 5,
+    "germanClassic": 5
+  },
+  "pendingDates": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
+  ],
+  "note": "12/1批次完成；11/24至11/30逐日缺漏保留追蹤。"
+}

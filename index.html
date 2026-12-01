@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:ital,wght@0,400;0,500;0,600&family=Noto+Serif+TC:wght@500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?t=20261123-backfill-photos-r153">
+<link rel="stylesheet" href="assets/style.css?t=20261201-daily-photos-r154">
 </head>
 <body>
 <header class="topbar" id="topbar">
@@ -93,13 +93,14 @@
 <script>
 (() => {
   const originalFetch = window.fetch.bind(window);
-  const cacheKey = '20261123-backfill-photos-r153';
+  const cacheKey = '20261201-daily-photos-r154';
   const manifestUrls = [
     'data/backfill-july-manifest.json?t=' + cacheKey,
     'data/backfill-august-manifest.json?t=' + cacheKey,
     'data/backfill-september-manifest.json?t=' + cacheKey,
     'data/backfill-october-manifest.json?t=' + cacheKey,
-    'data/backfill-november-manifest.json?t=' + cacheKey
+    'data/backfill-november-manifest.json?t=' + cacheKey,
+    'data/backfill-december-manifest.json?t=' + cacheKey
   ];
   const keyOf = (entry) => String(entry && (entry.dedupeKey || entry.id || entry.name || '')).trim();
   async function readJson(url) {
@@ -122,6 +123,7 @@
     const failures = [];
     let latestVersion = '';
     let latestGeneratedAt = '';
+    let pendingDates = [];
     const addEntries = chunk => {
       const chunkEntries = Array.isArray(chunk && chunk.entries) ? chunk.entries : [];
       for (const entry of chunkEntries) {
@@ -164,6 +166,7 @@
         continue;
       }
       if (!latestVersion) latestVersion = manifest.version || '';
+      if (Array.isArray(manifest.pendingDates)) pendingDates = pendingDates.concat(manifest.pendingDates);
       if (manifest.generatedAt && (!latestGeneratedAt || Date.parse(manifest.generatedAt) > Date.parse(latestGeneratedAt))) latestGeneratedAt = manifest.generatedAt;
       const files = Array.isArray(manifest.files) ? manifest.files.slice().reverse() : [];
       for (let start = 0; start < files.length; start += 5) {
@@ -193,7 +196,8 @@
     base.meta = Object.assign({}, base.meta || {}, {
       total:entries.length, backfillVersion:latestVersion || '2026-07-11',
       backfillGeneratedAt:latestGeneratedAt, backfillStatus:failures.length ? 'partial' : 'complete',
-      failedSources:failures
+      failedSources:failures,
+      pendingDates:Array.from(new Set(pendingDates)).sort()
     });
     return base;
   }
@@ -211,8 +215,8 @@
   };
 })();
 </script>
-<script src="assets/archive-taxonomy.js?t=20261123-backfill-photos-r153"></script>
-<script src="assets/app.js?t=20261123-backfill-photos-r153"></script>
+<script src="assets/archive-taxonomy.js?t=20261201-daily-photos-r154"></script>
+<script src="assets/app.js?t=20261201-daily-photos-r154"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d91a5be9cff54d3eacc5480681e22c28"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

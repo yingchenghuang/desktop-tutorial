@@ -107,10 +107,14 @@ def check_daily_art_and_competitions():
     from datetime import datetime, timezone, timedelta
     from zoneinfo import ZoneInfo
     import re
-    nov = get("data/backfill-november-manifest.json", True)
-    daily_files = sorted(f for f in nov.get("files", []) if re.fullmatch(r"backfill-november-\d{8}\.json", f))
+    # Read the manifests actually configured by the homepage across month boundaries.
+    home = get("", False).decode("utf-8")
+    month_paths = list(dict.fromkeys(re.findall(r"data/backfill-[a-z]+-manifest\.json", home)))
+    manifests = [(path, get(path, True)) for path in month_paths]
+    daily_files = sorted((f, path, m) for path,m in manifests for f in m.get("files", [])
+                         if re.fullmatch(r"backfill-[a-z]+-\d{8}\.json", f))
     assert daily_files, "No daily public-art file in month manifest"
-    daily_file = daily_files[-1]
+    daily_file, month_path, nov = max(daily_files, key=lambda row:row[0][-13:-5])
     day = datetime.strptime(daily_file[-13:-5], "%Y%m%d").date().isoformat()
     art = get("data/" + daily_file, True)
     comps = get("data/competitions.json", True)
@@ -125,7 +129,7 @@ def check_daily_art_and_competitions():
     assert all(e.get("website") and e.get("photo") and e.get("cityKeywords") and e.get("comment") and e.get("material") for e in records), "Art missing source/image/city/comment/material"
     assert len({e.get("dedupeKey") for e in active}) == len(active), "Competition duplicate keys"
     assert len(active) == cman.get("activeEntries"), "Competition manifest count mismatch"
-    added = [e for e in active if e.get("updated") == day]
+    added = [e for e in active if e.get("collectionDate", e.get("updated")) == day]
     assert len(added) == 5 and cman.get("addedToday") == 5, "Competition new count mismatch"
     assert all(e.get("cityKeywords") and e.get("website") and (e.get("photo") or (e.get("imageDisplayPolicy") == "link-only" and e.get("imageSourceUrl") and e.get("imageCredit") and e.get("imageRights"))) for e in active), "Competition missing city/source/image provenance"
     offset_mismatches = []
@@ -149,7 +153,7 @@ def check_daily_art_and_competitions():
             offset_mismatches.append(e.get("id"))
     assert not offset_mismatches, "Timezone offset mismatch: " + repr(offset_mismatches)
     REPORT["endpoints"][daily_file] = {"status":200,"entries":len(records),"groups":groups}
-    REPORT["endpoints"]["backfill-november-manifest.json"] = {"status":200,"version":nov.get("version"),"fileCount":len(nov.get("files",[]))}
+    REPORT["endpoints"][month_path] = {"status":200,"version":nov.get("version"),"fileCount":len(nov.get("files",[]))}
     REPORT["endpoints"]["competitions.json"] = {"status":200,"active":len(active),"addedToday":len(added),"expired":0}
     REPORT["endpoints"]["competition-manifest.json"] = {"status":200,"version":cman.get("version"),"active":cman.get("activeEntries")}
     REPORT["daily"] = {"date":day,"duplicateKeys":0,"missingSourceImageCity":0,"timezoneMismatches":0,"verifiedAlbertaReformOverrides":verified_timezone_overrides,"originalPhotoAudit":"not completed for all original images; source links and rights notes retained"}
@@ -344,12 +348,14 @@ def check_repaired_artwork_photos():
 def check_november_21_update():
     from playwright.sync_api import sync_playwright
     art = get('data/backfill-november-20261121.json', True)['entries']
-    calls = [e for e in get('data/competitions.json', True)['entries'] if e.get('collectionDate') == '2026-11-21']
+    calls = get('data/competitions-20261121-snapshot.json', True)['entries']
+    active_ids = {e['id'] for e in get('data/competitions.json', True)['entries']}
     shows = get('data/exhibitions-galleriesnow-20261121.json', True)['entries']
     assert len(art) == 20 and len(calls) == 5 and len(shows) == 5
     assert [sum(e.get('researchGroup') == k for e in art) for k in ['current','globalClassic','germanClassic']] == [10,5,5]
-    records = art + calls + shows
-    assert len({e['dedupeKey'] for e in records}) == 30
+    historical = art + calls + shows
+    records = art + [e for e in calls if e['id'] in active_ids] + shows
+    assert len({e['dedupeKey'] for e in historical}) == 30
     assert all(e.get('cityKeywords') and e.get('imageSourceUrl') and e.get('imageCredit') for e in records)
     nelligan = next(e for e in shows if 'Nelligan' in e['name'])
     assert nelligan['endDate'] == '2027-01-23' and nelligan.get('dateConflict')
@@ -373,7 +379,7 @@ def check_november_21_update():
             page.locator('#sheetClose').click()
             print('NOV21_IMAGE_OK '+item['id'],flush=True)
         page.set_viewport_size({'width':390,'height':844})
-        for item in [art[0],art[14],calls[3],shows[1]]:
+        for item in [art[0],art[14],shows[1]] + [e for e in calls[3:4] if e['id'] in active_ids]:
             page.locator('#q').fill(item['classicTitle'])
             card = page.locator('#grid [data-id="'+item['id']+'"]')
             card.wait_for(state='visible',timeout=15000)
@@ -381,6 +387,43 @@ def check_november_21_update():
             assert card.locator('.card-media img').evaluate('i=>i.complete&&i.naturalWidth>=120')
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
         REPORT['browser']['november21']={'publicArt':20,'distribution':[10,5,5],'competitions':5,'exhibitions':5,'cardAndDetailImages':30,'credits':'passed','mobile390':'passed','officialExhibitionDateConflict':'preserved','mapNewVerifiedVenues':5}
+        browser.close()
+
+def check_latest_daily_images(art, active):
+    from playwright.sync_api import sync_playwright
+    day = art[0]['collectionDate']
+    stamp = day.replace('-', '')
+    calls = [e for e in active if e.get('collectionDate') == day]
+    shows = get('data/exhibitions-galleriesnow-' + stamp + '.json', True)['entries']
+    records = art + calls + shows
+    assert len(records) == 30 and len({e['dedupeKey'] for e in records}) == 30
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True, args=['--no-sandbox'])
+        page = browser.new_page(viewport={'width':1360, 'height':950})
+        page.goto(BASE + '?verify=' + stamp, wait_until='domcontentloaded', timeout=70000)
+        page.wait_for_function("()=>/顯示/.test(document.querySelector('#resultCount').textContent)", timeout=120000)
+        for item in records:
+            card = page.locator('#grid [data-id="' + item['id'] + '"]')
+            assert card.count() == 1, item['id'] + ' missing or duplicated'
+            card.scroll_into_view_if_needed()
+            card.locator('.card-media img').evaluate("i=>i.loading='eager'")
+            page.wait_for_function("id=>{const i=document.querySelector('#grid [data-id=\"'+id+'\"] .card-media img');return i&&i.complete&&i.naturalWidth>=120}", arg=item['id'], timeout=45000)
+            assert card.locator('.card-image-credit').inner_text().strip()
+            card.click()
+            page.wait_for_function("()=>{const i=document.querySelector('#panel > figure img');return i&&i.complete&&i.naturalWidth>=120}", timeout=45000)
+            if item.get('termsNote'):
+                assert item['termsNote'] in page.locator('#panel').inner_text()
+            page.locator('#sheetClose').click()
+            print('DAILY_IMAGE_OK ' + item['id'], flush=True)
+        page.set_viewport_size({'width':390, 'height':844})
+        for item in [art[0], art[14], calls[0], shows[2]]:
+            page.locator('#q').fill(item['classicTitle'])
+            card = page.locator('#grid [data-id="' + item['id'] + '"]')
+            card.wait_for(state='visible', timeout=15000)
+            card.scroll_into_view_if_needed()
+            assert card.locator('.card-media img').evaluate('i=>i.complete&&i.naturalWidth>=120')
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+        REPORT['browser']['latestDaily'] = {'date':day, 'publicArt':20, 'competitions':5, 'exhibitions':5, 'cardAndDetailImages':30, 'mobile390':'passed', 'credits':'passed', 'termsNotes':'passed'}
         browser.close()
 
 def check_giraffe_case():
@@ -436,6 +479,7 @@ def main():
         check_repaired_artwork_photos()
         check_giraffe_case()
         check_november_21_update()
+        check_latest_daily_images(records, active)
     except Exception as e:
         FAILURES.append("Live endpoint: "+str(e))
     REPORT["failures"]=FAILURES

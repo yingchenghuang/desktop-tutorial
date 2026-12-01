@@ -400,8 +400,108 @@
         "accuracy": "典藏個案頁當前場址座標；非雕塑基礎測量",
         "updated": "2026-11-21"
       }
+    },
+    {
+      "type": "Feature",
+      "id": "public-art-2026-12-01-11-0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.76946210908645,
+          -36.86160984406452
+        ]
+      },
+      "properties": {
+        "workId": "public-art-2026-12-01-11",
+        "name": "11｜Pat Hanly｜The Seven Ages of Man",
+        "location": "The elevator lobbies over 7 stories of the building (Basement to Level 5), Building 505, Grafton Campus, University of Auckland, Tāmaki Makaurau Auckland",
+        "source": "https://publicart.nz/artworks/pat-hanly-1975",
+        "coordinateSource": "https://publicart.nz/artworks/pat-hanly-1975",
+        "accuracy": "官方典藏個案頁當前場址座標，非作品基礎測量",
+        "updated": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "public-art-2026-12-01-12-0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.50829975135318,
+          -45.86841698491311
+        ]
+      },
+      "properties": {
+        "workId": "public-art-2026-12-01-12",
+        "name": "12｜Marté Szirmay｜Sculpture",
+        "location": "Wall of School of Medicine building, Cnr Great King and Frederick Sts, University of Otago, Main Campus, North Dunedin, Ōtepoti Dunedin",
+        "source": "https://publicart.nz/artworks/marte-szirmay-1975",
+        "coordinateSource": "https://publicart.nz/artworks/marte-szirmay-1975",
+        "accuracy": "官方典藏個案頁當前場址座標，非作品基礎測量",
+        "updated": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "public-art-2026-12-01-13-0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.77679701265896,
+          -41.278549670662024
+        ]
+      },
+      "properties": {
+        "workId": "public-art-2026-12-01-13",
+        "name": "13｜John Drawbridge｜Untitled [Beehive Mural]",
+        "location": "Banquet Hall, Ground Floor, The Executive Wing (Beehive), Parliament, Pipitea, Te Whanganui-a-Tara Wellington",
+        "source": "https://publicart.nz/artworks/john-drawbridge-1975",
+        "coordinateSource": "https://publicart.nz/artworks/john-drawbridge-1975",
+        "accuracy": "官方典藏個案頁當前場址座標，非作品基礎測量",
+        "updated": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "public-art-2026-12-01-14-0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.76909310526662,
+          -36.86127721097022
+        ]
+      },
+      "properties": {
+        "workId": "public-art-2026-12-01-14",
+        "name": "14｜Greer Twiss｜Link",
+        "location": "Level 1, Building 505, Medical School, University Auckland, Grafton, Tāmaki Makaurau Auckland",
+        "source": "https://publicart.nz/artworks/greer-twiss-1976",
+        "coordinateSource": "https://publicart.nz/artworks/greer-twiss-1976",
+        "accuracy": "官方典藏個案頁當前場址座標，非作品基礎測量",
+        "updated": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "public-art-2026-12-01-15-0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.8822355,
+          -36.9912102
+        ]
+      },
+      "properties": {
+        "workId": "public-art-2026-12-01-15",
+        "name": "15｜Shona McFarlane（製作 Roy Miller／Miller Studios）｜The Rainbow",
+        "location": "Mezzanine level, main food court atrium, Westfield Manukau City Mall, Tāmaki Makaurau Auckland",
+        "source": "https://publicart.nz/artworks/shona-mcfarlane-1976",
+        "coordinateSource": "https://publicart.nz/artworks/shona-mcfarlane-1976",
+        "accuracy": "官方典藏個案頁當前場址座標，非作品基礎測量",
+        "updated": "2026-12-01"
+      }
     }
   ],
-  "updated": "2026-11-21",
-  "version": "20261121-daily-photos-r151"
+  "updated": "2026-12-01",
+  "version": "20261201-daily-photos-r154"
 }

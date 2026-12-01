@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-01",
+  "checkedAt": "2026-12-01T19:18:27+08:00",
+  "sources": [
+    {
+      "name": "Public Art Archive",
+      "url": "https://www.publicartarchive.org/",
+      "bodyReadable": true,
+      "httpStatus": 200,
+      "status": "入口正文可讀",
+      "error": null,
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Institute for Public Art",
+      "url": "https://www.instituteforpublicart.org/",
+      "bodyReadable": true,
+      "httpStatus": 200,
+      "status": "入口正文可讀",
+      "error": null,
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "CODAworx",
+      "url": "https://www.codaworx.com/",
+      "bodyReadable": false,
+      "httpStatus": "error",
+      "status": "受阻或未取得正文",
+      "error": "HTTP Error 403: Forbidden",
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Americans for the Arts · Public Art",
+      "url": "https://artsu.americansforthearts.org/publicart",
+      "bodyReadable": false,
+      "httpStatus": "error",
+      "status": "受阻或未取得正文",
+      "error": "HTTP Error 403: Forbidden",
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Museum der 1000 Orte",
+      "url": "https://www.museum-der-1000-orte.de/",
+      "bodyReadable": true,
+      "httpStatus": 200,
+      "status": "入口正文可讀",
+      "error": null,
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "bbk berlin · KiöR",
+      "url": "https://kioer.bbk-kulturwerk.de/de",
+      "bodyReadable": false,
+      "httpStatus": "error",
+      "status": "受阻或未取得正文",
+      "error": "HTTP Error 401: Unauthorized",
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "KORO",
+      "url": "https://koro.no/english/",
+      "bodyReadable": true,
+      "httpStatus": 200,
+      "status": "入口正文可讀",
+      "error": null,
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Public Art Agency Sweden",
+      "url": "https://publicartagencysweden.com/",
+      "bodyReadable": true,
+      "httpStatus": 200,
+      "status": "入口正文可讀",
+      "error": null,
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "MAPS Museum",
+      "url": "https://mapsmuseum.com/en/",
+      "bodyReadable": false,
+      "httpStatus": "error",
+      "status": "受阻或未取得正文",
+      "error": "HTTP Error 403: Forbidden",
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Swiss Federal Office · Kunst am Bau",
+      "url": "https://www.bbl.admin.ch/de/kunst-am-bau",
+      "bodyReadable": false,
+      "httpStatus": "error",
+      "status": "受阻或未取得正文",
+      "error": "HTTP Error 503: Service Unavailable",
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Public Art Fund",
+      "url": "https://www.publicartfund.org/",
+      "bodyReadable": false,
+      "httpStatus": "error",
+      "status": "受阻或未取得正文",
+      "error": "HTTP Error 403: Forbidden",
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Creative Time",
+      "url": "https://creativetime.org/",
+      "bodyReadable": false,
+      "httpStatus": "error",
+      "status": "受阻或未取得正文",
+      "error": "HTTP Error 403: Forbidden",
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Artangel",
+      "url": "https://www.artangel.org.uk/",
+      "bodyReadable": false,
+      "httpStatus": "error",
+      "status": "受阻或未取得正文",
+      "error": "HTTP Error 403: Forbidden",
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Fourth Plinth",
+      "url": "https://www.london.gov.uk/programmes-strategies/arts-and-culture/current-culture-projects/fourth-plinth-trafalgar-square",
+      "bodyReadable": false,
+      "httpStatus": "error",
+      "status": "受阻或未取得正文",
+      "error": "HTTP Error 403: Forbidden",
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Forecast Public Art",
+      "url": "https://forecastpublicart.org/",
+      "bodyReadable": false,
+      "httpStatus": 202,
+      "status": "受阻或未取得正文",
+      "error": null,
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Art Platform Japan",
+      "url": "https://artplatform.go.jp/",
+      "bodyReadable": true,
+      "httpStatus": 200,
+      "status": "入口正文可讀",
+      "error": null,
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Echigo-Tsumari Art Field",
+      "url": "https://www.echigo-tsumari.jp/en/search/",
+      "bodyReadable": true,
+      "httpStatus": 200,
+      "status": "入口正文可讀",
+      "error": null,
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Seoul Public Art Archive",
+      "url": "https://news.seoul.go.kr/culture/design/public-archive",
+      "bodyReadable": true,
+      "httpStatus": 200,
+      "status": "入口正文可讀",
+      "error": null,
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Toronto Public Art",
+      "url": "https://www.toronto.ca/explore-enjoy/history-art-culture/public-art/",
+      "bodyReadable": true,
+      "httpStatus": 200,
+      "status": "入口正文可讀",
+      "error": null,
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Vancouver Public Art",
+      "url": "https://vancouver.ca/parks-recreation-culture/public-art.aspx",
+      "bodyReadable": false,
+      "httpStatus": "error",
+      "status": "受阻或未取得正文",
+      "error": "HTTP Error 403: Forbidden",
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Melbourne Public Art Open Data",
+      "url": "https://data.melbourne.vic.gov.au/explore/dataset/public-artworks-fountains-and-monuments/",
+      "bodyReadable": true,
+      "httpStatus": 200,
+      "status": "入口正文可讀",
+      "error": null,
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "文化部公共藝術",
+      "url": "https://publicart.moc.gov.tw/home/zh-tw",
+      "bodyReadable": false,
+      "httpStatus": "error",
+      "status": "受阻或未取得正文",
+      "error": "HTTP Error 403: Forbidden",
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Land Art Flevoland",
+      "url": "https://www.landartflevoland.nl/en/",
+      "bodyReadable": true,
+      "httpStatus": 200,
+      "status": "入口正文可讀",
+      "error": null,
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "GalleriesNow",
+      "url": "https://www.galleriesnow.net/newsletter/newsletter-17-nov-2026/",
+      "bodyReadable": true,
+      "httpStatus": 200,
+      "status": "入口正文可讀",
+      "error": null,
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Raumfragen",
+      "url": "https://raumfragen.eu/",
+      "bodyReadable": true,
+      "httpStatus": 200,
+      "status": "入口正文可讀",
+      "error": null,
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Public Art München",
+      "url": "https://www.publicartmuenchen.de/en/",
+      "bodyReadable": true,
+      "httpStatus": 200,
+      "status": "入口正文可讀",
+      "error": null,
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Public Art Lab Berlin",
+      "url": "https://www.publicartlab-berlin.de/",
+      "bodyReadable": true,
+      "httpStatus": 200,
+      "status": "入口正文可讀",
+      "error": null,
+      "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    }
+  ],
+  "summary": {
+    "total": 27,
+    "readable": 15,
+    "blocked": 12
+  },
+  "additionalChecks": [
+    "KOERNOE 15件正式作品頁",
+    "Public Art NZ 5件當前典藏JSON",
+    "GalleriesNow 11/24電子報五展",
+    "各主辦個展頁／官方新聞稿",
+    "Nashville官方徵件正文由網路檢索回讀，執行環境回傳防護頁",
+    "Newport徵件正文可讀，截止日由二手列表交叉核對，官方時刻待核",
+    "Fort Worth 17頁官方PDF",
+    "Cleveland 5頁官方PDF",
+    "IN SITU 13頁官方PDF"
+  ],
+  "limits": "Newport截止時刻、Cleveland營業結束的數字時間、Gainesville國際資格皆明示待核。不得把HTTP200的無正文防護頁算可讀。"
+}
