@@ -1,15 +1,16 @@
 {
-  "version": "20261201-distinct-cases-r155",
-  "generatedAt": "2026-12-01T19:32:59+08:00",
+  "version": "20261202-daily-photos-r156",
+  "generatedAt": "2026-12-02T04:33:17+08:00",
   "files": [
-    "backfill-december-20261201.json"
+    "backfill-december-20261201.json",
+    "backfill-december-20261202.json"
   ],
-  "totalEntries": 20,
+  "totalEntries": 40,
   "addedToday": 20,
   "counts": {
-    "current": 10,
-    "globalClassic": 5,
-    "germanClassic": 5
+    "current": 20,
+    "globalClassic": 10,
+    "germanClassic": 10
   },
   "pendingDates": [
     "2026-11-24",
@@ -20,5 +21,7 @@
     "2026-11-29",
     "2026-11-30"
   ],
-  "note": "12/1批次完成；11/24至11/30逐日缺漏保留追蹤。"
+  "note": "12/1與12/2每日20件均已入庫；11/24至11/30七日缺口保留追蹤。",
+  "expectedEntries": 40,
+  "imageEntries": 40
 }

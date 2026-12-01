@@ -1,6 +1,6 @@
 {
-  "version": "20261201-daily-photos-r154",
-  "updated": "2026-12-01",
+  "version": "20261202-daily-photos-r156",
+  "updated": "2026-12-02",
   "scope": "三個新增研究來源的11個案例，另連結今日已收錄的4件紐西蘭作品。只有可核實場址座標者標點。 另加入使用者指定之法國長頸鹿幼兒園，依官方專案導航地址定位。 11月21日增加5件已核對紐西蘭典藏座標。",
   "attribution": "© OpenStreetMap contributors",
   "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
@@ -649,12 +649,137 @@
         }
       ],
       "archived": false
+    },
+    {
+      "id": "public-art-2026-12-02-11",
+      "name": "11｜Frank Szirmay｜The Godwit",
+      "country": "紐西蘭 / Napier",
+      "cityKeywords": [
+        "Napier",
+        "納皮爾"
+      ],
+      "originalDate": "1977",
+      "updated": "2026-12-02",
+      "comment": "以候鳥塍鷸的簡化輪廓呼應機場旁野生保護區及昔日航空公司標誌。由航空公司於1977年贈予機場，將飛行、遷徙與地方生態連接；非人物紀念塑像。",
+      "website": "https://publicart.nz/artworks/frank-szirmay-1977",
+      "accessNote": "本日官方典藏列可見；機場、校園、圖書館及建築內場域依管理時間進入。",
+      "locations": [
+        {
+          "lat": -39.46575972126765,
+          "lon": 176.87288825464748,
+          "label": "Hawke's Bay Airport near Avis Car Rental depot, 111D Main North Rd, Ahuriri Napier",
+          "coordinateSource": "https://publicart.nz/artworks/frank-szirmay-1977",
+          "accuracy": "本日官方典藏個案頁當前場址座標，非作品基礎測量",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "archived": false
+    },
+    {
+      "id": "public-art-2026-12-02-12",
+      "name": "12｜Colin McCahon｜Untitled [MacKillop College windows]",
+      "country": "紐西蘭 / Rotorua",
+      "cityKeywords": [
+        "Rotorua",
+        "羅托魯瓦"
+      ],
+      "originalDate": "1977",
+      "updated": "2026-12-02",
+      "comment": "原為MacKillop College教堂設計的兩扇玻璃窗，2020年移入John Paul College表演藝術中心前廳，增設保護玻璃與背光。圖像受Tamatekapua會堂窗戶啟發，保留1977原作與2020移置兩段時間。",
+      "website": "https://publicart.nz/artworks/colin-mccahon-1977",
+      "accessNote": "本日官方典藏列可見；機場、校園、圖書館及建築內場域依管理時間進入。",
+      "locations": [
+        {
+          "lat": -38.1429768,
+          "lon": 176.2296701,
+          "label": "Entrance foyer of Thurston Performing Arts Centre, John Paul College, Kahu St, Utuhina, Rotorua.",
+          "coordinateSource": "https://publicart.nz/artworks/colin-mccahon-1977",
+          "accuracy": "本日官方典藏個案頁當前場址座標，非作品基礎測量",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "archived": false
+    },
+    {
+      "id": "public-art-2026-12-02-13",
+      "name": "13｜Jeffrey Harris｜The Jasmine Pathway",
+      "country": "紐西蘭 / Dunedin",
+      "cityKeywords": [
+        "Dunedin",
+        "但尼丁"
+      ],
+      "originalDate": "1978",
+      "updated": "2026-12-02",
+      "comment": "以多重人物與場景形成萬花筒般的動態構圖，三幅畫共同裝框並受玻璃保護。由Reid Farmers於百年紀念時捐贈，置於市立圖書館，將複合敘事帶入日常閱讀場所。",
+      "website": "https://publicart.nz/artworks/jeffrey-harris-1978",
+      "accessNote": "本日官方典藏列可見；機場、校園、圖書館及建築內場域依管理時間進入。",
+      "locations": [
+        {
+          "lat": -45.87284011527138,
+          "lon": 170.5034165382358,
+          "label": "Ground Floor, Dunedin City Library, 230 Moray Place, CBD, Ōtepoti Dunedin",
+          "coordinateSource": "https://publicart.nz/artworks/jeffrey-harris-1978",
+          "accuracy": "本日官方典藏個案頁當前場址座標，非作品基礎測量",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "archived": false
+    },
+    {
+      "id": "public-art-2026-12-02-14",
+      "name": "14｜Merv Sarson｜Images of the South",
+      "country": "紐西蘭 / Invercargill",
+      "cityKeywords": [
+        "Invercargill",
+        "因弗卡吉爾"
+      ],
+      "originalDate": "1978",
+      "updated": "2026-12-02",
+      "comment": "以鳥、河流、山勢與毛利kōwhaiwhai圖案構成風格化地景。高4.44公尺、寬4.9公尺的淺浮雕嵌入行人通廊，讓移動中的觀看與地方自然圖像相遇；山形是否特指Milford Sound依官方維持可能性。",
+      "website": "https://publicart.nz/artworks/merv-sarson-1978",
+      "accessNote": "本日官方典藏列可見；機場、校園、圖書館及建築內場域依管理時間進入。",
+      "locations": [
+        {
+          "lat": -46.41087715054008,
+          "lon": 168.34916397929192,
+          "label": "Inside pedestrian mall/thoroughfare, 25 Don St (formerly State Insurance Building, currently SIT City Campus Building), CBD, Waihōpai Invercargill",
+          "coordinateSource": "https://publicart.nz/artworks/merv-sarson-1978",
+          "accuracy": "本日官方典藏個案頁當前場址座標，非作品基礎測量",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "archived": false
+    },
+    {
+      "id": "public-art-2026-12-02-15",
+      "name": "15｜Guy Ngan｜Untitled [Aotea Lagoon]",
+      "country": "紐西蘭 / Porirua",
+      "cityKeywords": [
+        "Porirua",
+        "波里魯阿"
+      ],
+      "originalDate": "1979",
+      "updated": "2026-12-02",
+      "comment": "原為扶輪社玫瑰花園中心製作的不鏽鋼雕塑，因花園乾熱與公園改造多次移位，2025年重設於濕地植栽旁木棧道西南端。作品的抽象輪廓連結社區營造，也揭示維護與再安置是公共藝術生命的一部分。",
+      "website": "https://publicart.nz/artworks/guy-ngan-1979",
+      "accessNote": "本日官方典藏列可見；機場、校園、圖書館及建築內場域依管理時間進入。",
+      "locations": [
+        {
+          "lat": -41.12111333618355,
+          "lon": 174.85490963896936,
+          "label": "Southern end, Aotea Lagoon, Papakōwhai Road, Papakōwhai, Porirua.",
+          "coordinateSource": "https://publicart.nz/artworks/guy-ngan-1979",
+          "accuracy": "本日官方典藏個案頁當前場址座標，非作品基礎測量",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "archived": false
     }
   ],
   "stats": {
-    "catalogWorks": 26,
-    "locatedWorks": 21,
+    "catalogWorks": 31,
+    "locatedWorks": 26,
     "pendingWorks": 5,
-    "locations": 25
+    "locations": 30
   }
 }

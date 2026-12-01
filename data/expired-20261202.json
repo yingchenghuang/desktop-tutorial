@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "date": "2026-12-02",
+    "reason": "依含時區截止瞬間移出有效列表，完整記錄保留"
+  },
+  "entries": [
+    {
+      "id": "competition-2026-11-08-04",
+      "dedupeKey": "opportunity:dresden-polizeireiterstaffel-kunst-am-bau-2026",
+      "name": "04｜SIB Dresden｜Präsidium Bereitschaftspolizei／Polizeireiterstaffel Kunst am Bau",
+      "category": "公開徵件",
+      "tier": "競圖資料庫",
+      "region": "西方",
+      "country": "德國 / Dresden",
+      "cityKeywords": [
+        "Dresden",
+        "德勒斯登"
+      ],
+      "media": [
+        "建築/場域"
+      ],
+      "works": "Präsidium Bereitschaftspolizei／Polizeireiterstaffel Kunst am Bau｜€56,000（含稅）｜截止 2026-12-01 13:00",
+      "comment": "為警察騎警設施辦理Kunst am Bau競圖，要求作品回應基地建築、公共性與使用情境。",
+      "website": "https://www.bbk-sachsenanhalt.de/wettbewerb-kunst-am-bau/",
+      "workPage": "https://www.bbk-sachsenanhalt.de/wettbewerb-kunst-am-bau/",
+      "photo": "https://www.bbk-sachsenanhalt.de/wp-content/uploads/2026/10/Screenshot-2026-10-28-135433.png",
+      "classicImage": "https://www.bbk-sachsenanhalt.de/wp-content/uploads/2026/10/Screenshot-2026-10-28-135433.png",
+      "classicTitle": "Präsidium Bereitschaftspolizei／Polizeireiterstaffel Kunst am Bau",
+      "classicDesc": "為警察騎警設施辦理Kunst am Bau競圖，要求作品回應基地建築、公共性與使用情境。",
+      "artistStatement": "為警察騎警設施辦理Kunst am Bau競圖，要求作品回應基地建築、公共性與使用情境。",
+      "artistStatementSource": "https://www.bbk-sachsenanhalt.de/wettbewerb-kunst-am-bau/",
+      "status": "官方來源",
+      "updated": "2026-11-08",
+      "sourceCheckedDate": "2026-11-08",
+      "deadline": "2026-12-01T13:00:00+01:00",
+      "deadlineTimezone": "Europe/Berlin",
+      "deadlinePrecision": "time",
+      "deadlineLabel": "截止 2026-12-01T13:00:00+01:00",
+      "organizer": "SIB Dresden",
+      "budget": "€56,000（含稅）",
+      "eligibility": "專業藝術家自然人或藝術工作團隊；學生不得申請；程序使用德語。七名入選者中至少一名為35歲以下青年藝術家。",
+      "applicationFee": "未公開（官方未列；入選酬金€500並非申請費）",
+      "relatedByCity": [],
+      "imageCredit": "官方徵件頁之圖片或官方頁面預覽；非未來入選作品",
+      "imageVerification": "2026-11-08 已核對徵件身分與圖像性質。"
+    }
+  ]
+}

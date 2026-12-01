@@ -1,6 +1,6 @@
 {
-  "version": "20261201-distinct-cases-r155",
-  "generatedAt": "2026-12-01T19:32:59+08:00",
+  "version": "20261202-daily-photos-r156",
+  "generatedAt": "2026-12-02T04:33:17+08:00",
   "files": [
     "exhibitions.json",
     "exhibitions-galleriesnow-backfill-20261119-01.json",
@@ -13,18 +13,19 @@
     "exhibitions-galleriesnow-20261121.json",
     "exhibitions-galleriesnow-20261122.json",
     "exhibitions-galleriesnow-20261123.json",
-    "exhibitions-galleriesnow-20261201.json"
+    "exhibitions-galleriesnow-20261201.json",
+    "exhibitions-galleriesnow-20261202.json"
   ],
   "dailyTarget": 5,
-  "totalEntries": 289,
+  "totalEntries": 294,
   "addedToday": 5,
-  "officialSourceEntries": 54,
-  "imageEntries": 70,
-  "note": "11月23日補檔5則國際展覽；保留來源刊期、實際展期與補登時間。",
+  "officialSourceEntries": 68,
+  "imageEntries": 75,
+  "note": "12/2收錄12/1電子報五展；主辦日期與刊載差異明示，既有專題與歷史保留。",
   "weeklyTarget": 5,
   "backfilledEntries": 209,
   "backfillSourcePeriod": "2026-11-03 至 2026-11-10",
-  "sourceCheckedDate": "2026-12-01",
+  "sourceCheckedDate": "2026-12-02",
   "imageSourceEntries": 224,
   "linkedImageEntries": 219,
   "sourcePendingEntries": 10

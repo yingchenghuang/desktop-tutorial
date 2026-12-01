@@ -500,8 +500,108 @@
         "accuracy": "官方典藏個案頁當前場址座標，非作品基礎測量",
         "updated": "2026-12-01"
       }
+    },
+    {
+      "type": "Feature",
+      "id": "public-art-2026-12-02-11-0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.87288825464748,
+          -39.46575972126765
+        ]
+      },
+      "properties": {
+        "workId": "public-art-2026-12-02-11",
+        "name": "11｜Frank Szirmay｜The Godwit",
+        "location": "Hawke's Bay Airport near Avis Car Rental depot, 111D Main North Rd, Ahuriri Napier",
+        "source": "https://publicart.nz/artworks/frank-szirmay-1977",
+        "coordinateSource": "https://publicart.nz/artworks/frank-szirmay-1977",
+        "accuracy": "本日官方典藏個案頁當前場址座標，非作品基礎測量",
+        "updated": "2026-12-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "public-art-2026-12-02-12-0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.2296701,
+          -38.1429768
+        ]
+      },
+      "properties": {
+        "workId": "public-art-2026-12-02-12",
+        "name": "12｜Colin McCahon｜Untitled [MacKillop College windows]",
+        "location": "Entrance foyer of Thurston Performing Arts Centre, John Paul College, Kahu St, Utuhina, Rotorua.",
+        "source": "https://publicart.nz/artworks/colin-mccahon-1977",
+        "coordinateSource": "https://publicart.nz/artworks/colin-mccahon-1977",
+        "accuracy": "本日官方典藏個案頁當前場址座標，非作品基礎測量",
+        "updated": "2026-12-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "public-art-2026-12-02-13-0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.5034165382358,
+          -45.87284011527138
+        ]
+      },
+      "properties": {
+        "workId": "public-art-2026-12-02-13",
+        "name": "13｜Jeffrey Harris｜The Jasmine Pathway",
+        "location": "Ground Floor, Dunedin City Library, 230 Moray Place, CBD, Ōtepoti Dunedin",
+        "source": "https://publicart.nz/artworks/jeffrey-harris-1978",
+        "coordinateSource": "https://publicart.nz/artworks/jeffrey-harris-1978",
+        "accuracy": "本日官方典藏個案頁當前場址座標，非作品基礎測量",
+        "updated": "2026-12-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "public-art-2026-12-02-14-0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.34916397929192,
+          -46.41087715054008
+        ]
+      },
+      "properties": {
+        "workId": "public-art-2026-12-02-14",
+        "name": "14｜Merv Sarson｜Images of the South",
+        "location": "Inside pedestrian mall/thoroughfare, 25 Don St (formerly State Insurance Building, currently SIT City Campus Building), CBD, Waihōpai Invercargill",
+        "source": "https://publicart.nz/artworks/merv-sarson-1978",
+        "coordinateSource": "https://publicart.nz/artworks/merv-sarson-1978",
+        "accuracy": "本日官方典藏個案頁當前場址座標，非作品基礎測量",
+        "updated": "2026-12-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "public-art-2026-12-02-15-0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.85490963896936,
+          -41.12111333618355
+        ]
+      },
+      "properties": {
+        "workId": "public-art-2026-12-02-15",
+        "name": "15｜Guy Ngan｜Untitled [Aotea Lagoon]",
+        "location": "Southern end, Aotea Lagoon, Papakōwhai Road, Papakōwhai, Porirua.",
+        "source": "https://publicart.nz/artworks/guy-ngan-1979",
+        "coordinateSource": "https://publicart.nz/artworks/guy-ngan-1979",
+        "accuracy": "本日官方典藏個案頁當前場址座標，非作品基礎測量",
+        "updated": "2026-12-02"
+      }
     }
   ],
-  "updated": "2026-12-01",
-  "version": "20261201-daily-photos-r154"
+  "updated": "2026-12-02",
+  "version": "20261202-daily-photos-r156"
 }
