@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "generatedAt": "2026-12-01T19:18:27+08:00",
-  "status": "published and Notion verified; live browser verification pending",
+  "status": "published; live Chrome and Notion readback passed",
   "publicArt": {
     "total": 20,
     "distribution": {
@@ -43,7 +43,8 @@
     "exhibitions": 35
   },
   "sourceScan": {
-    "readable": 15,
+    "total": 28,
+    "readable": 16,
     "blocked": 12
   },
   "notion": {
@@ -51,6 +52,27 @@
     "nativeImages": 30,
     "covers": 30,
     "twoImageUrlProperties": 30,
-    "existingDeadlineAndScreenshotRepair": 1
-  }
+    "existingDeadlineAndScreenshotRepair": 1,
+    "sourceAliasesReplacedInPlace": 6
+  },
+  "identityChecks": {
+    "newKeysUnique": 30,
+    "canonicalKoernoeProjectIdCollisions": 0,
+    "newTitleCollisions": 0,
+    "comparisonScope": "既有單件作品、展覽與徵件；跨語言作品編號交叉核對，排除藝術家簡介"
+  },
+  "publicImageReadback": {
+    "verified": 31,
+    "status": "HTTP200與影像解碼通過"
+  },
+  "browser": {
+    "run": 46638008834,
+    "job": 142609505533,
+    "status": "success",
+    "cardAndDetailImages": 30,
+    "mobileWidth": 390,
+    "failures": []
+  },
+  "contentCommit": "669280679f8f7fa85bd9d1f5a5bf4fec37d4e057",
+  "pagesRun": 46638005681
 }

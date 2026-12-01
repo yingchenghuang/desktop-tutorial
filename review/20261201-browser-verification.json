@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-01",
+  "contentCommit": "669280679f8f7fa85bd9d1f5a5bf4fec37d4e057",
+  "pagesRun": 46638005681,
+  "browserRun": 46638008834,
+  "browserJob": 142609505533,
+  "status": "success",
+  "report": {
+    "base": "https://yingchenghuang.github.io/desktop-tutorial/",
+    "endpoints": {
+      "homepage": {
+        "status": 200,
+        "bytes": 18483
+      },
+      "app.js": {
+        "status": 200,
+        "bytes": 52999
+      },
+      "publicspace-manifest.json": {
+        "status": 200,
+        "version": "publicspace-20261130-automated",
+        "imageTotal": 4057
+      },
+      "publicspace-catalog.json": {
+        "status": 200,
+        "entries": 248,
+        "imageLinks": 4057
+      },
+      "backfill-december-20261201.json": {
+        "status": 200,
+        "entries": 20,
+        "groups": {
+          "current": 10,
+          "globalClassic": 5,
+          "germanClassic": 5
+        }
+      },
+      "data/backfill-december-manifest.json": {
+        "status": 200,
+        "version": "20261201-distinct-cases-r155",
+        "fileCount": 1
+      },
+      "competitions.json": {
+        "status": 200,
+        "active": 107,
+        "addedToday": 5,
+        "expired": 0
+      },
+      "competition-manifest.json": {
+        "status": 200,
+        "version": "20261201-distinct-cases-r155",
+        "active": 107
+      }
+    },
+    "imagesSample": [
+      {
+        "key": "publicspace:a001-can-mula-multipurpose-centre",
+        "url": "https://www.publicspace.org/documents/220568/420995/1.+Mollet+del+Vall%C3%A8s.jpg/102d9e6e-9c24-7f87-9111-3bf42616780c?version=1.0&t=1586875061000",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "bytesRead": 512
+      },
+      {
+        "key": "publicspace:e189-1202",
+        "url": "https://www.publicspace.org/documents/220568/412259/51234kk11.jpg/0b2e55ca-9f00-6173-fd71-8a160a3ec33c?version=1.0&t=1525251450215",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "bytesRead": 512
+      },
+      {
+        "key": "publicspace:g206-lift11-urban-installations-festival",
+        "url": "https://www.publicspace.org/documents/220568/506026/14523G206_05.jpg/954edb9d-ad06-8163-9bce-4c04159fb9ee?version=1.0&t=1525251546278",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "bytesRead": 512
+      },
+      {
+        "key": "publicspace:j082-network-of-footpaths-and-cycling-routes-on-cape-santa-pola",
+        "url": "https://www.publicspace.org/documents/220568/0/J082R%C2%A9RASarquitectos_DavidFrutos_fitxa.jpg/73f1b328-2854-436a-dd0d-c1f6282e99e7?version=1.0&t=1552388823370",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "bytesRead": 512
+      },
+      {
+        "key": "publicspace:k293-street-square",
+        "url": "https://www.publicspace.org/documents/220568/1114571/0_IMATGEPrincipal_K293+copia.jpg/ae29b8d5-8214-877d-f64c-eee61eaf8720?version=1.0&t=1566899899475",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "bytesRead": 512
+      },
+      {
+        "key": "publicspace:p465-studio-mars-spatial-design-laboratory",
+        "url": "https://www.publicspace.org/documents/220568/6359952/2025+%40+Walter+Herfst+P465+overview+of+the+Mark+en+Franciscanessen+square.jpg/3263a998-c369-c27e-67fd-3630e5086dba?version=1.0&t=1790941531384",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "bytesRead": 512
+      }
+    ],
+    "browser": {
+      "searchCount": 1,
+      "case": "Bridgefoot Street Park",
+      "secondaryGalleryFigures": 19,
+      "mobileSearchAndDetail": "390px passed",
+      "todayArtSearch": 1,
+      "todayCompetitionSearch": 1,
+      "crossDatabaseCity": "Seattle artwork → 4Culture competition: success",
+      "artworkMap": {
+        "locatedWorks": 21,
+        "locations": 25,
+        "pendingWorks": 5,
+        "desktopMobileDeepLink": "passed",
+        "tileRequests": "mocked; no automated tile downloads"
+      },
+      "researchFilters": {
+        "primary": 4,
+        "advanced": 5,
+        "pendingReasonAndProfileScope": "passed",
+        "pendingUrlRestore": "passed",
+        "originalCurrencyBudget": "passed",
+        "countryCityEraIntersection": "passed",
+        "urlRestoreAndReset": "passed",
+        "mobile390": "passed"
+      },
+      "repairedArtworkPhotos": {
+        "realPhotos": 30,
+        "cardsAndDetailImages": "passed",
+        "sourceOnlyPlaceholders": 0,
+        "attribution": "passed",
+        "mobile390": "passed"
+      },
+      "giraffeCase": {
+        "imagesAndDrawings": 10,
+        "caseFactsAndSources": "passed",
+        "franceCitySchool2010Filter": "passed",
+        "mapOfficialAddress": "passed",
+        "mobile390": "passed",
+        "existingNotionPageLinked": true
+      },
+      "november21": {
+        "publicArt": 20,
+        "distribution": [
+          10,
+          5,
+          5
+        ],
+        "competitions": 5,
+        "exhibitions": 5,
+        "cardAndDetailImages": 30,
+        "credits": "passed",
+        "mobile390": "passed",
+        "officialExhibitionDateConflict": "preserved",
+        "mapNewVerifiedVenues": 5
+      },
+      "latestDaily": {
+        "date": "2026-12-01",
+        "publicArt": 20,
+        "competitions": 5,
+        "exhibitions": 5,
+        "cardAndDetailImages": 30,
+        "mobile390": "passed",
+        "credits": "passed",
+        "termsNotes": "passed"
+      }
+    },
+    "daily": {
+      "date": "2026-12-01",
+      "duplicateKeys": 0,
+      "missingSourceImageCity": 0,
+      "timezoneMismatches": 0,
+      "verifiedAlbertaReformOverrides": [
+        "competition-2026-11-11-05"
+      ],
+      "originalPhotoAudit": "not completed for all original images; source links and rights notes retained"
+    },
+    "failures": []
+  }
+}

@@ -244,11 +244,20 @@
       "status": "入口正文可讀",
       "error": null,
       "note": "僅代表入口可讀，不宣稱全站無新資料或歷史全數收錄。"
+    },
+    {
+      "name": "Sztuka Publiczna",
+      "url": "https://sztukapubliczna.pl/",
+      "bodyReadable": true,
+      "httpStatus": 200,
+      "status": "入口正文可讀",
+      "error": null,
+      "note": "使用者固定來源，另補回巡查清單；不代表已完整匯入全站。"
     }
   ],
   "summary": {
-    "total": 27,
-    "readable": 15,
+    "total": 28,
+    "readable": 16,
     "blocked": 12
   },
   "additionalChecks": [
