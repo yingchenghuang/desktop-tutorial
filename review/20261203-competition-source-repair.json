@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-03",
+  "status": "corrected and Notion-updated; deployment verification pending",
+  "trigger": "12/2 post-publication content audit",
+  "correctedExisting": 3,
+  "countsTowardDailyTarget": false,
+  "items": [
+    {
+      "id": "competition-2026-11-11-04",
+      "name": "Ville de Questembert — Projet artistique dans l’espace public 2027",
+      "problem": "名稱與dedupeKey屬Questembert，但內文、城市、期限、來源與圖片被誤套為artspring Berlin徵件。",
+      "officialSource": "https://www.questembert.bzh/actualites/appel-a-projet-artistique-dans-lespace-public-2027-5eme-edition/",
+      "officialGuide": "https://www.questembert.bzh/wp-content/uploads/2026/10/appel-a-projets-2027.pdf",
+      "deadline": "2026-12-13T23:59:59+01:00",
+      "deadlineTimezone": "Europe/Paris",
+      "deadlinePrecision": "date",
+      "notionPage": "https://app.notion.com/p/41634a20271a8132ab4fd4bd016d8d22"
+    },
+    {
+      "id": "competition-2026-11-22-05",
+      "name": "Reno-Tahoe Airport Authority — RFQ #26/27-12",
+      "problem": "名稱、id與dedupeKey屬Reno RFQ，但其餘欄位被誤套為Sado藝術祭徵件。",
+      "officialSource": "https://www.renoairport.com/doing-business/solicitation-opportunities/",
+      "officialGuide": "https://artist.callforentry.org/fair_plans/18457.pdf",
+      "deadline": "2027-01-14T23:59:00-08:00",
+      "deadlineTimezone": "America/Los_Angeles",
+      "deadlinePrecision": "minute",
+      "notionPage": "https://app.notion.com/p/42434a20271a81be955be3293de7df9c"
+    },
+    {
+      "id": "competition-2026-11-19-01",
+      "name": "Sogndal kommune — Saften 多功能建築公共藝術公開預審",
+      "problem": "現行有效清單缺少可解碼照片；原頁只提供徵件識別GIF。",
+      "officialSource": "https://www.sogndal.kommune.no/aktuelt/2026-09-28-inviterer-til-opning-av-saften-og-draegnisalen",
+      "correction": "改用Sogndal kommune官方刊載的Saften實際建築場址照片，明示不是尚未完成的藝術作品。",
+      "notionPage": "https://app.notion.com/p/41c34a20271a8175a672e81e52677fc7"
+    }
+  ],
+  "imageValidation": {
+    "count": 3,
+    "format": "image/jpeg",
+    "decoded": true,
+    "note": "兩張錯置圖片已以各自正式主辦來源的真實場址／既有作品照片替換，均非本次尚未完成的委託成果。"
+  },
+  "dailyStatus": {
+    "2026-12-02": "網站資料20/5/5與5展覽已發布；Notion 30新頁及2既有修正已存在，但本次發現兩筆既有修正內容錯置並完成原地更正。",
+    "2026-12-03": "本檔只記錄修正，不代表12/3每日20/5/5與5展覽已完成。"
+  }
+}

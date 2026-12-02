@@ -1,21 +1,25 @@
 {
-  "version": "20261202-daily-photos-r156",
-  "generatedAt": "2026-12-02T04:33:17+08:00",
+  "version": "20261203-competition-source-repair-r157",
+  "generatedAt": "2026-12-03T05:20:00+08:00",
   "files": [
     "competitions.json"
   ],
-  "activeEntries": 112,
-  "addedToday": 5,
-  "addedThisRun": 5,
-  "expiredRemoved": 1,
+  "activeEntries": 107,
+  "addedToday": 0,
+  "addedThisRun": 0,
+  "expiredRemoved": 5,
   "expiredRemovedIds": [
-    "competition-2026-11-08-04"
+    "competition-2026-11-23-03",
+    "competition-2026-11-19-03",
+    "competition-2026-11-19-04",
+    "competition-2026-11-01-04",
+    "competition-2026-09-27-04"
   ],
   "duplicateRemoved": 0,
   "duplicateRemovedIds": [],
   "counts": {
-    "total": 112,
-    "active": 112
+    "total": 107,
+    "active": 107
   },
   "germanAddedToday": 0,
   "scopeRemoved": 0,
@@ -43,10 +47,8 @@
       "oldDeadline": "2026-11-25T16:30:00-07:00"
     }
   ],
-  "note": "12/2新增五件；修正兩件既有資料，依正式編號恢復一件仍有效的Reno懸吊委託，舊案修正不計五新案。",
-  "restoredExisting": 1,
-  "restoredExistingIds": [
-    "competition-2026-11-22-05"
-  ],
-  "existingCorrected": 2
+  "note": "12/3實質回讀發現Questembert與Reno兩筆既有修正遭錯誤套入其他徵件內容，已依正式來源原地更正；Saften補上主辦城市官方場址照片；另將截至執行瞬間已截止的5筆移入expired-20261203.json。12/3新徵件尚未新增。",
+  "restoredExisting": 0,
+  "restoredExistingIds": [],
+  "existingCorrected": 3
 }
