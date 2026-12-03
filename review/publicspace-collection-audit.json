@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T03:29:37+08:00",
+  "generatedAt": "2026-12-03T08:38:20+08:00",
   "discoveredUniqueUrls": 250,
   "newUrlsRequested": 2,
   "newRecordsImported": 0,
   "fetchFailuresOrInvalid": 2,
   "discovery": {
     "worksInitial": 1,
-    "worksBrowser": 10,
+    "worksBrowser": 1,
     "indexButtons": [
       "Country",
       "City",
