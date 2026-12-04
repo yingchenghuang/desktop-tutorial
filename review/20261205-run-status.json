@@ -1,0 +1,119 @@
+{
+  "runDate": "2026-12-05",
+  "timezone": "Asia/Taipei",
+  "status": "partial-correction-only",
+  "lastCompleteDailyDate": "2026-12-02",
+  "dailyTargets": {
+    "publicArt": {
+      "required": 20,
+      "distributionRequired": {
+        "current": 10,
+        "globalClassic": 5,
+        "germanClassic": 5
+      },
+      "added": 0,
+      "complete": false
+    },
+    "competitions": {
+      "required": 5,
+      "added": 0,
+      "complete": false
+    },
+    "exhibitions": {
+      "required": 5,
+      "added": 0,
+      "complete": false
+    }
+  },
+  "sameDayDedupe": {
+    "notionDatesChecked": [
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05"
+    ],
+    "rowsFound": 0,
+    "duplicateRowsCreated": 0
+  },
+  "corrections": [
+    {
+      "id": "competition-2026-11-11-04",
+      "name": "Ville de Questembert — Projet artistique dans l’espace public 2027",
+      "scope": "Website and existing Notion page corrected in place",
+      "deadline": "2026-12-13T23:59:59+01:00",
+      "deadlineTimezone": "Europe/Paris",
+      "deadlinePrecision": "date"
+    },
+    {
+      "id": "competition-2026-11-22-05",
+      "name": "Reno-Tahoe Airport Authority — RNO New Gen A&B Concourses Ceiling-Based Artwork RFQ #26/27-12",
+      "scope": "Website and existing Notion page corrected in place",
+      "deadline": "2027-01-14T23:59:00-08:00",
+      "deadlineTimezone": "America/Los_Angeles",
+      "deadlinePrecision": "minute"
+    },
+    {
+      "id": "competition-2026-11-19-01",
+      "name": "Sogndal kommune — Saften flerbrukshus",
+      "scope": "Website and existing Notion page received a real site photograph; no new record created"
+    }
+  ],
+  "activeCompetitionValidation": {
+    "activeEntries": 107,
+    "expiredEntries": 0,
+    "duplicateDedupeKeys": 0,
+    "unparseableDeadlines": 0,
+    "timezoneErrors": 0,
+    "missingCityKeywords": 0,
+    "missingRequiredFields": 0,
+    "expiredMovedToHistory": 5
+  },
+  "deployment": {
+    "correctionCommit": "6f6b459e375f6977a3d9912a652a7e4784953128",
+    "pagesRun": 46971289858,
+    "pagesConclusion": "success",
+    "latestMainObserved": "52b4e5ea7a86551e6ece2580d1d94020266fff7a",
+    "latestMainNote": "Later GitHub Actions commits only refresh the unreviewed PublicSpace catalog and do not satisfy daily 20/5/5."
+  },
+  "liveVerification": {
+    "homepage": true,
+    "dailyJson": true,
+    "publicArtManifest": true,
+    "competitionsJson": true,
+    "competitionManifest": true,
+    "questembertCardAndDetail": true,
+    "questembertDetailImageNaturalWidth": 1100,
+    "questembertDetailImageNaturalHeight": 826,
+    "dailyJsonParsed": true,
+    "dailyJsonDate": "2026-12-02",
+    "dailyJsonTotal": 20,
+    "dailyJsonDistribution": {
+      "current": 10,
+      "globalClassic": 5,
+      "germanClassic": 5
+    }
+  },
+  "notionVerification": {
+    "correctedPagesFetched": 3,
+    "propertyRepairsVerified": 3,
+    "newRowsFor2026-12-05": 0,
+    "sqlLimitNote": "Final aggregate retry reached Notion's shared Query Data Source allowance; individual corrected pages were fetched successfully after the updates."
+  },
+  "remaining": {
+    "currentDate": "2026-12-05",
+    "publicArt": 20,
+    "competitions": 5,
+    "exhibitions": 5,
+    "olderPendingDates": [
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-03",
+      "2026-12-04"
+    ]
+  },
+  "overallComplete": false
+}
