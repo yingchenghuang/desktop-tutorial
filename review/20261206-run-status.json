@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Taipei",
+  "generatedAt": "2026-12-06T05:08:00+08:00",
+  "overallComplete": false,
+  "lastCompleteDailyDate": "2026-12-02",
+  "dailyTargets": {
+    "publicArt": {
+      "required": 20,
+      "actual": 0,
+      "distributionRequired": {
+        "currentOrOngoing": 10,
+        "globalClassics": 5,
+        "germanophoneClassics": 5
+      },
+      "distributionActual": {
+        "currentOrOngoing": 0,
+        "globalClassics": 0,
+        "germanophoneClassics": 0
+      }
+    },
+    "competitions": {
+      "required": 5,
+      "actual": 0
+    },
+    "exhibitions": {
+      "required": 5,
+      "actual": 0
+    }
+  },
+  "notion": {
+    "pageId": "d1232d1e8e284745a0d14cd7d911ec62",
+    "datesChecked": [
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "rowsFound": 0,
+    "status": "未完成"
+  },
+  "competitionMaintenance": {
+    "activeBefore": 107,
+    "expiredMovedToHistory": 16,
+    "activeAfter": 91,
+    "newToday": 0,
+    "expiredRemaining": 0,
+    "deadlineParseFailures": 0,
+    "timezoneFailures": 0,
+    "duplicateDedupeKeys": 0,
+    "missingCityKeywords": 0,
+    "missingRelatedByCity": 0,
+    "missingSources": 0,
+    "missingImages": 0,
+    "missingRequiredTerms": 0,
+    "historyFile": "data/expired-20261206.json"
+  },
+  "pendingDates": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "pendingCounts": {
+    "publicArt": 220,
+    "competitions": 55,
+    "exhibitions": 55
+  },
+  "note": "本次未以未查核內容填補每日額度；僅完成可驗證的逾期徵件維護。網站、Notion與來源實質新增尚未完成，不得宣稱每日更新完成。"
+}
