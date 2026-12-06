@@ -1,36 +1,21 @@
 {
-  "version": "20261206-expired-prune-r158",
-  "generatedAt": "2026-12-06T05:08:00+08:00",
+  "version": "20261207-expired-prune-r159",
+  "generatedAt": "2026-12-07T05:04:19+08:00",
   "files": [
     "competitions.json"
   ],
-  "activeEntries": 91,
+  "activeEntries": 90,
   "addedToday": 0,
   "addedThisRun": 0,
-  "expiredRemoved": 16,
+  "expiredRemoved": 1,
   "expiredRemovedIds": [
-    "competition-2026-11-21-01",
-    "competition-2026-11-21-02",
-    "competition-2026-11-20-01",
-    "competition-2026-11-20-04",
-    "competition-2026-11-15-04",
-    "competition-2026-11-13-03",
-    "competition-2026-11-12-05",
-    "competition-2026-11-10-02",
-    "competition-2026-11-08-05",
-    "competition-2026-11-06-03",
-    "competition-2026-11-06-04",
-    "competition-2026-11-03-05",
-    "competition-2026-11-01-02",
-    "competition-2026-10-18-02",
-    "competition-2026-10-17-05",
-    "competition-2026-10-03-04"
+    "competition-2026-11-23-05"
   ],
   "duplicateRemoved": 0,
   "duplicateRemovedIds": [],
   "counts": {
-    "total": 91,
-    "active": 91
+    "total": 90,
+    "active": 90
   },
   "germanAddedToday": 0,
   "scopeRemoved": 0,
@@ -58,7 +43,7 @@
       "oldDeadline": "2026-11-25T16:30:00-07:00"
     }
   ],
-  "note": "12月6日維護僅將截至執行瞬間已截止的16筆移入expired-20261206.json，保留其完整歷史資料；現行有效清單剩91筆。12月6日新徵件尚未新增。",
+  "note": "12月7日維護僅將截至執行瞬間已截止的1筆移入expired-20261207.json，保留完整歷史；現行有效清單剩90筆。12月7日新徵件尚未新增。",
   "restoredExisting": 0,
   "restoredExistingIds": [],
   "existingCorrected": 0

@@ -1,35 +1,20 @@
 {
   "meta": {
-    "activeEntries": 91,
+    "activeEntries": 90,
     "addedToday": 0,
     "addedThisRun": 0,
-    "expiredRemoved": 16,
+    "expiredRemoved": 1,
     "expiredRemovedIds": [
-      "competition-2026-11-21-01",
-      "competition-2026-11-21-02",
-      "competition-2026-11-20-01",
-      "competition-2026-11-20-04",
-      "competition-2026-11-15-04",
-      "competition-2026-11-13-03",
-      "competition-2026-11-12-05",
-      "competition-2026-11-10-02",
-      "competition-2026-11-08-05",
-      "competition-2026-11-06-03",
-      "competition-2026-11-06-04",
-      "competition-2026-11-03-05",
-      "competition-2026-11-01-02",
-      "competition-2026-10-18-02",
-      "competition-2026-10-17-05",
-      "competition-2026-10-03-04"
+      "competition-2026-11-23-05"
     ],
     "duplicateRemoved": 0,
     "duplicateRemovedIds": [],
     "source": "政府、公共藝術機構與正式申請平台",
-    "note": "12月6日僅依含時區截止瞬間移除16筆已逾期舊案並完整保留於expired-20261206.json；12月6日新徵件尚未新增。",
-    "generatedAt": "2026-12-06T05:08:00+08:00",
-    "version": "20261206-expired-prune-r158",
-    "date": "2026-12-06",
-    "total": 91
+    "note": "12月7日僅依含時區截止瞬間移除1筆已逾期舊案並完整保留於expired-20261207.json；12月7日新徵件尚未新增。",
+    "generatedAt": "2026-12-07T05:04:19+08:00",
+    "version": "20261207-expired-prune-r159",
+    "date": "2026-12-07",
+    "total": 90
   },
   "entries": [
     {
@@ -144,63 +129,6 @@
       "eligibility": "官方公開頁未完整列出，須依註冊後RFQ文件。",
       "budget": "第二階段入選團隊每隊US$16,000概念設計費；完整實施預算未公開",
       "applicationFee": "第一階段無申請費或獎金",
-      "opportunityType": "公共藝術委託公開徵件"
-    },
-    {
-      "name": "05｜Pitt County Arts Council at Emerge／Pitt County Civic Arts Committee｜Greenville Town Common Mural RFQ",
-      "category": "公開徵件",
-      "tier": "競圖資料庫",
-      "region": "西方",
-      "country": "美國 / North Carolina",
-      "cityKeywords": [
-        "Greenville",
-        "格林維爾"
-      ],
-      "media": [
-        "依正式簡章與最終設計"
-      ],
-      "works": "Greenville Town Common Mural RFQ｜未定",
-      "comment": "為Town Common約6×180英尺弧形擋土牆徵求戶外壁畫，要求回應Greenville場址並形成友善公共體驗。",
-      "website": "https://www.ncarts.org/news/events/greenville-town-common-mural-rfq",
-      "workPage": "https://www.ncarts.org/news/events/greenville-town-common-mural-rfq",
-      "photo": "https://yingchenghuang.github.io/desktop-tutorial/assets/images/daily-20261123/competition-2026-11-23-05.jpg",
-      "classicImage": "https://yingchenghuang.github.io/desktop-tutorial/assets/images/daily-20261123/competition-2026-11-23-05.jpg",
-      "classicTitle": "Greenville Town Common Mural RFQ｜未定",
-      "classicDesc": "為Town Common約6×180英尺弧形擋土牆徵求戶外壁畫，要求回應Greenville場址並形成友善公共體驗。",
-      "artistStatement": "為Town Common約6×180英尺弧形擋土牆徵求戶外壁畫，要求回應Greenville場址並形成友善公共體驗。",
-      "artistStatementSource": "https://www.ncarts.org/news/events/greenville-town-common-mural-rfq",
-      "status": "官方來源",
-      "updated": "2026-11-23",
-      "collectionDate": "2026-11-23",
-      "material": "依正式簡章與最終設計",
-      "originalDate": "未定",
-      "accessNote": "申請以官方簡章、附件及後續更正為準。",
-      "imageSourceUrl": "https://www.ncarts.org/news/events/greenville-town-common-mural-rfq",
-      "imageOriginalUrl": "https://cloudfront-us-east-1.images.arcpublishing.com/gray/2SGKVK4KS5GTPE3CBFIF2AGQJE.png",
-      "imageCredit": "Pitt County Arts Council提供／WITN刊載",
-      "imageRights": "原來源保留著作權；未查得開放再利用授權，不宣稱已取得再授權。本站提供等比例JPEG研究預覽，原圖與完整圖說見來源。",
-      "imageDisplayPolicy": "display",
-      "imageVerification": "2026-11-28已下載、解碼並轉存等比例JPEG；待部署後瀏覽器naturalWidth回讀",
-      "statementType": "來源資料繁體中文整理，非逐字引言",
-      "sourceCheckedDate": "2026-11-28",
-      "reviewedAt": "2026-11-28",
-      "relatedByCity": [],
-      "id": "competition-2026-11-23-05",
-      "imageCachedPath": "assets/images/daily-20261123/competition-2026-11-23-05.jpg",
-      "imageFallbacks": [
-        "https://cloudfront-us-east-1.images.arcpublishing.com/gray/2SGKVK4KS5GTPE3CBFIF2AGQJE.png"
-      ],
-      "imageCaption": "Town Common曲面擋土牆場址照片，非完成壁畫",
-      "imageProcessing": "等比例縮至最長邊1100px，JPEG壓縮；未另裁切。",
-      "dedupeKey": "opportunity:greenville-town-common-mural-rfq",
-      "deadline": "2026-12-05T23:59:00-05:00",
-      "deadlineTimezone": "America/New_York",
-      "deadlinePrecision": "minute",
-      "deadlineLabel": "2026-12-05T23:59:00-05:00",
-      "organizer": "Pitt County Arts Council at Emerge／Pitt County Civic Arts Committee",
-      "eligibility": "視覺藝術家；官方公開頁未再限縮地區，完整資格以申請文件為準。",
-      "budget": "三名決選者各US$500提案費；得標者US$15,000於2027年完成壁畫",
-      "applicationFee": "無",
       "opportunityType": "公共藝術委託公開徵件"
     },
     {
