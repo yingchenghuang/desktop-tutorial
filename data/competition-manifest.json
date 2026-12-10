@@ -1,49 +1,38 @@
 {
-  "version": "20261207-expired-prune-r159",
-  "generatedAt": "2026-12-07T05:04:19+08:00",
+  "version": "20261211-expired-prune-r160",
+  "generatedAt": "2026-12-11T05:04:33+08:00",
   "files": [
     "competitions.json"
   ],
-  "activeEntries": 90,
+  "activeEntries": 78,
   "addedToday": 0,
   "addedThisRun": 0,
-  "expiredRemoved": 1,
+  "expiredRemoved": 12,
   "expiredRemovedIds": [
-    "competition-2026-11-23-05"
+    "competition-2026-11-21-03",
+    "competition-2026-11-20-02",
+    "competition-2026-11-19-01",
+    "competition-2026-11-15-05",
+    "competition-2026-11-14-03",
+    "competition-2026-10-31-05",
+    "competition-2026-10-29-04",
+    "competition-2026-10-11-03",
+    "competition-2026-10-04-04",
+    "competition-2026-10-03-01",
+    "competition-2026-12-01-05",
+    "competition-2026-12-02-02"
   ],
   "duplicateRemoved": 0,
   "duplicateRemovedIds": [],
   "counts": {
-    "total": 90,
-    "active": 90
+    "total": 78,
+    "active": 78
   },
   "germanAddedToday": 0,
   "scopeRemoved": 0,
   "inferredTimezoneEntries": 0,
-  "timezoneCorrections": [
-    {
-      "id": "competition-2026-11-11-05",
-      "newDeadline": "2027-01-15T23:59:00-06:00",
-      "reason": "Alberta Time ABT, UTC-06 year-round from 2026-11-01",
-      "source": "https://www.alberta.ca/albertas-new-time-system-abt",
-      "oldDeadline": "2027-01-15T23:59:00-07:00"
-    },
-    {
-      "id": "competition-2026-11-11-02",
-      "newDeadline": "2027-01-11T23:59:59-07:00",
-      "reason": "British Columbia Pacific Time PCT, UTC-07 year-round from 2026-11-01",
-      "source": "https://news.gov.bc.ca/releases/2026AG0013-000209",
-      "oldDeadline": "2027-01-11T23:59:59-08:00"
-    },
-    {
-      "id": "competition-2026-11-03-04",
-      "newDeadline": "2026-11-25T16:30:00-06:00",
-      "reason": "Alberta Time ABT, UTC-06 year-round from 2026-11-01",
-      "source": "https://www.alberta.ca/albertas-new-time-system-abt",
-      "oldDeadline": "2026-11-25T16:30:00-07:00"
-    }
-  ],
-  "note": "12月7日維護僅將截至執行瞬間已截止的1筆移入expired-20261207.json，保留完整歷史；現行有效清單剩90筆。12月7日新徵件尚未新增。",
+  "timezoneCorrections": [],
+  "note": "12月11日維護僅將截至執行瞬間已截止的12筆移入expired-20261211.json，保留完整歷史；現行有效清單剩78筆。12月11日新徵件尚未新增。",
   "restoredExisting": 0,
   "restoredExistingIds": [],
   "existingCorrected": 0
