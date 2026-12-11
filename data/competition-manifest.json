@@ -1,27 +1,14 @@
 {
-  "version": "20261211-expired-prune-r160",
-  "generatedAt": "2026-12-11T05:04:33+08:00",
+  "version": "20261212-gap-audit-r161",
+  "generatedAt": "2026-12-12T05:15:00+08:00",
   "files": [
     "competitions.json"
   ],
   "activeEntries": 78,
   "addedToday": 0,
   "addedThisRun": 0,
-  "expiredRemoved": 12,
-  "expiredRemovedIds": [
-    "competition-2026-11-21-03",
-    "competition-2026-11-20-02",
-    "competition-2026-11-19-01",
-    "competition-2026-11-15-05",
-    "competition-2026-11-14-03",
-    "competition-2026-10-31-05",
-    "competition-2026-10-29-04",
-    "competition-2026-10-11-03",
-    "competition-2026-10-04-04",
-    "competition-2026-10-03-01",
-    "competition-2026-12-01-05",
-    "competition-2026-12-02-02"
-  ],
+  "expiredRemoved": 0,
+  "expiredRemovedIds": [],
   "duplicateRemoved": 0,
   "duplicateRemovedIds": [],
   "counts": {
@@ -32,8 +19,27 @@
   "scopeRemoved": 0,
   "inferredTimezoneEntries": 0,
   "timezoneCorrections": [],
-  "note": "12月11日維護僅將截至執行瞬間已截止的12筆移入expired-20261211.json，保留完整歷史；現行有效清單剩78筆。12月11日新徵件尚未新增。",
+  "note": "12/12執行瞬間78筆有效徵件均未逾期；新發現5個候選尚未完成圖片、全文與全庫去重驗收，未提前加入。11/24–11/30及12/3–12/12缺日保留。",
   "restoredExisting": 0,
   "restoredExistingIds": [],
-  "existingCorrected": 0
+  "existingCorrected": 0,
+  "pendingDates": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+  ]
 }
