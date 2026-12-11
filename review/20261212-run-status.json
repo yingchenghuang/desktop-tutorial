@@ -1,0 +1,119 @@
+{
+  "runDate": "2026-12-12",
+  "generatedAt": "2026-12-12T05:15:00+08:00",
+  "overallComplete": false,
+  "lastCompleteDailyDate": "2026-12-02",
+  "today": {
+    "publicArt": {
+      "total": 0,
+      "current": 0,
+      "globalClassic": 0,
+      "germanClassic": 0,
+      "target": 20
+    },
+    "competitions": {
+      "added": 0,
+      "target": 5
+    },
+    "exhibitions": {
+      "added": 0,
+      "target": 5
+    },
+    "notionAdded": 0
+  },
+  "pendingDates": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+  ],
+  "pendingCounts": {
+    "publicArt": 340,
+    "competitions": 85,
+    "exhibitions": 85
+  },
+  "competitionValidation": {
+    "activeEntries": 78,
+    "newlyExpired": 0,
+    "expiredRemaining": 0,
+    "deadlineParseFailures": 0,
+    "timezoneOffsetFailures": 0
+  },
+  "sourceScan": {
+    "total": 28,
+    "bodyRead": 25,
+    "blocked": 3,
+    "blockedSources": [
+      {
+        "name": "文化部公共藝術官方網站",
+        "url": "https://publicart.moc.gov.tw/home/zh-tw",
+        "status": "回讀受阻"
+      },
+      {
+        "name": "Fourth Plinth London",
+        "url": "https://www.london.gov.uk/programmes-strategies/arts-and-culture/current-culture-projects/fourth-plinth-trafalgar-square",
+        "status": "回讀受阻"
+      },
+      {
+        "name": "GalleriesNow Newsletter",
+        "url": "https://www.galleriesnow.net/newsletter/",
+        "status": "回讀受阻"
+      }
+    ],
+    "note": "其餘25個固定入口已讀到正文；入口可讀不代表逐件候選已完成內容、圖片與授權驗收。"
+  },
+  "competitionCandidates": [
+    {
+      "title": "Raleigh Stormwater Public Art",
+      "city": "Raleigh",
+      "deadline": "2027-01-15T23:59:00-05:00",
+      "source": "https://raleighnc.gov/stormwater/news/raleigh-arts-issues-call-artists",
+      "status": "條款已核；圖片與全庫去重待完成"
+    },
+    {
+      "title": "To kunstverk i Ålesund sentrum",
+      "city": "Ålesund",
+      "deadline": "2027-01-14T23:59:59+01:00",
+      "source": "https://www.offentligkunstoppdrag.no/utlysning/to-kunstverk-i-alesund-sentrum/",
+      "status": "日期精度date；圖片與全庫去重待完成"
+    },
+    {
+      "title": "Nye Frydenlund barneskole",
+      "city": "Narvik",
+      "deadline": "2026-12-28T23:59:59+01:00",
+      "source": "https://www.offentligkunstoppdrag.no/utlysning/apen-utlysning-kunstprosjekt-nye-frydenlund-barneskole-i-narvik/",
+      "status": "日期精度date；官方照片已見，實際影像URL待驗"
+    },
+    {
+      "title": "Ellingsrudåsen skole",
+      "city": "Oslo",
+      "deadline": "2027-01-15T23:59:59+01:00",
+      "source": "https://www.offentligkunstoppdrag.no/utlysning/apen-prekvalifisering-kunstprosjekt-til-ellingsrudasen-skole/",
+      "status": "日期精度date；官方建築示意圖已見，實際影像URL待驗"
+    },
+    {
+      "title": "Midlertidig kunstverk i Jekteviken",
+      "city": "Bergen",
+      "deadline": "2027-01-31T23:59:59+01:00",
+      "source": "https://portal-vip.bergen.kommune.no/hvaskjer/tema/vi-bygger-bergen/kunst-i-offentlige-rom/kunstoppdrag/apen-prekvalifisering-midlertidig-kunstverk-i-jekteviken",
+      "status": "搜尋結果讀到條款；正文回讀受阻且圖片待驗，不得入有效清單"
+    }
+  ],
+  "publication": {
+    "contentAdded": false,
+    "reason": "未完成20件公共藝術、5件競圖及5件展覽的逐件實質與圖像驗收；不以候選或固定來源取代每日內容。"
+  }
+}
