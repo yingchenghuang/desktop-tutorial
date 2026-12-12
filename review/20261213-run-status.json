@@ -66,11 +66,42 @@
   "publication": {
     "contentAdded": true,
     "scope": "competition-only",
-    "reason": "僅5筆競圖完成實質與圖像驗收；公共藝術與國際展覽仍未足額，不宣稱整體完成。"
+    "reason": "僅5筆競圖完成實質與圖像驗收；公共藝術與國際展覽仍未足額，不宣稱整體完成。",
+    "githubCommit": "bfe01f747edf808ddd86a0c145f1c70a0daf1a66"
   },
   "expiredArchive": "data/competition-expired-archive-20261213.json",
   "notion": {
-    "status": "pending-after-github-commit",
-    "expectedCompetitionPages": 5
+    "status": "verified",
+    "competitionPages": 5,
+    "publicArtPages": 0,
+    "exhibitionPages": 0,
+    "uniqueDedupeKeys": 5,
+    "pages": [
+      {
+        "id": "43434a20-271a-81f5-a3b7-c661eb49d553",
+        "url": "https://app.notion.com/p/43434a20271a81f5a3b7c661eb49d553?pvs=204",
+        "dedupeKey": "opportunity:alesund-kommune:to-kunstverk-i-alesund-sentrum:2027"
+      },
+      {
+        "id": "43434a20-271a-81e6-95ee-d3fc1da64716",
+        "url": "https://app.notion.com/p/43434a20271a81e695eed3fc1da64716?pvs=204",
+        "dedupeKey": "opportunity:narvik-kommune:nye-frydenlund-barneskole:2026"
+      },
+      {
+        "id": "43434a20-271a-812e-a9eb-c73da663f7d8",
+        "url": "https://app.notion.com/p/43434a20271a812ea9ebc73da663f7d8?pvs=204",
+        "dedupeKey": "opportunity:oslo-kunstsamling:ellingsrudasen-skole:2027"
+      },
+      {
+        "id": "43434a20-271a-81ac-a917-c43190f392a6",
+        "url": "https://app.notion.com/p/43434a20271a81aca917c43190f392a6?pvs=204",
+        "dedupeKey": "opportunity:bergen-kommune:rolland-skole:2026"
+      },
+      {
+        "id": "43434a20-271a-8147-bdcb-d08c48f88377",
+        "url": "https://app.notion.com/p/43434a20271a8147bdcbd08c48f88377?pvs=204",
+        "dedupeKey": "opportunity:bergen-kommune:jekteviken-midlertidig-kunstverk:2027"
+      }
+    ]
   }
 }
