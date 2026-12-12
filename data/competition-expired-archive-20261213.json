@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "date": "2026-12-13",
+    "reason": "依含時區截止瞬間自有效清單移除；保留完整歷史資料供追溯",
+    "removedAt": "2026-12-13T05:34:00+08:00",
+    "count": 2
+  },
+  "entries": [
+    {
+      "name": "05｜City of Concord Public Art Commission｜Downtown Concord Sculpture Show 2027至2029雕塑借展徵件",
+      "category": "公開徵件",
+      "tier": "競圖資料庫",
+      "region": "西方",
+      "country": "美國 / Concord",
+      "cityKeywords": [
+        "Concord",
+        "康科德（北卡羅來納州）"
+      ],
+      "media": [
+        "雕塑"
+      ],
+      "works": "Downtown Concord Sculpture Show 2027至2029雕塑借展徵件｜未定",
+      "comment": "徵選既有原創戶外雕塑，於Union Street借展兩年。每位最多提交三件，每件最多三張高解析影像，需配合市府基礎固定系統、運輸安裝與拆除。作品著作權與所有權保留於藝術家。",
+      "website": "https://concordnc.gov/Services/Community/News/ID/480/City-of-Concord-Seeking-Artist-Submissions-for-the-Downtown-Concord-Sculpture-Show",
+      "workPage": "https://concordnc.gov/Services/Community/News/ID/480/City-of-Concord-Seeking-Artist-Submissions-for-the-Downtown-Concord-Sculpture-Show",
+      "photo": "https://yingchenghuang.github.io/desktop-tutorial/assets/images/daily-20261121/competition-2026-11-21-05.jpg",
+      "classicImage": "https://yingchenghuang.github.io/desktop-tutorial/assets/images/daily-20261121/competition-2026-11-21-05.jpg",
+      "classicTitle": "Downtown Concord Sculpture Show 2027至2029雕塑借展徵件｜未定",
+      "classicDesc": "徵選既有原創戶外雕塑，於Union Street借展兩年。每位最多提交三件，每件最多三張高解析影像，需配合市府基礎固定系統、運輸安裝與拆除。作品著作權與所有權保留於藝術家。 預定2027年3月至2029年3月；此為借展招募，不保證今日展示名單。",
+      "artistStatement": "徵選既有原創戶外雕塑，於Union Street借展兩年。每位最多提交三件，每件最多三張高解析影像，需配合市府基礎固定系統、運輸安裝與拆除。作品著作權與所有權保留於藝術家。",
+      "artistStatementSource": "https://concordnc.gov/Services/Community/News/ID/480/City-of-Concord-Seeking-Artist-Submissions-for-the-Downtown-Concord-Sculpture-Show",
+      "status": "官方來源",
+      "updated": "2026-11-21",
+      "collectionDate": "2026-11-21",
+      "material": "適合戶外的耐候雕塑",
+      "accessNote": "預定2027年3月至2029年3月；此為借展招募，不保證今日展示名單。",
+      "imageSourceUrl": "https://decatursculpturetour.com/artist/nathan-pierce/7",
+      "imageOriginalUrl": "https://decatursculpturetour.com/images/2016/23---Connected---Nathan-Pierce00003.jpg",
+      "imageCredit": "Nathan Pierce《Connected》；影像出處 Decatur Sculpture Tour官方2016檔案，原頁未列攝影者",
+      "imageRights": "原來源保留著作權；未查得開放再利用授權，不宣稱已取得再授權。本站為研究索引提供等比例JPEG預覽，原圖與完整圖說見來源。",
+      "imageDisplayPolicy": "display",
+      "imageVerification": "已下載解碼並逐張檢視作品對應；不代表圖像已獲開放授權",
+      "statementType": "第一方資料繁體中文整理，非逐字引言",
+      "sourceCheckedDate": "2026-11-21",
+      "reviewedAt": "2026-11-21",
+      "relatedByCity": [],
+      "id": "competition-2026-11-21-05",
+      "dedupeKey": "opportunity:concord-downtown-sculpture-show-2027-2029",
+      "deadline": "2026-12-11T23:59:00-05:00",
+      "deadlineTimezone": "America/New_York",
+      "deadlinePrecision": "datetime",
+      "deadlineTimezoneInferred": true,
+      "deadlineLabel": "2026-12-11 23:59（依主辦城市當地時間；原簡章未寫時區）",
+      "organizer": "City of Concord Public Art Commission",
+      "eligibility": "居住美國且18歲以上藝術家，專業雕塑家優先；市府員工與公共藝術委員不得申請。最多三件既有原創作品，需在兩年借展期間可供展示。",
+      "budget": "每件 USD 2,500，含兩年借展、運輸、安裝與拆除；無另列製作預算",
+      "applicationFee": "官方未公開",
+      "opportunityType": "戶外雕塑兩年借展公開徵選",
+      "imageCaption": "Concord過去參展藝術家Nathan Pierce的同名作品《Connected》歷史範例，圖為Decatur 2016檔案；非Concord場址照、非2027徵件結果",
+      "researchSources": [
+        {
+          "label": "官方八頁完整徵件簡章",
+          "url": "https://concordnc.gov/LinkClick.aspx?fileticket=gDqdL09ybZM%3D&portalid=0"
+        }
+      ],
+      "imageCachedPath": "assets/images/daily-20261121/competition-2026-11-21-05.jpg",
+      "imageFallbacks": [
+        "https://decatursculpturetour.com/images/2016/23---Connected---Nathan-Pierce00003.jpg"
+      ],
+      "imageProcessing": "等比例縮至最長邊1100px，JPEG壓縮；未另裁切。原來源可能已使用取景或裁框。"
+    },
+    {
+      "category": "公開徵件",
+      "status": "官方來源",
+      "updated": "2026-10-18",
+      "id": "competition-2026-10-18-01",
+      "dedupeKey": "opportunity-2026-10-18-city-of-olathe-2027-olathe-outdoor-sculpture-series",
+      "name": "01｜City of Olathe｜2027 Olathe Outdoor Sculpture Series",
+      "tier": "競圖資料庫",
+      "region": "西方",
+      "country": "美國 / Olathe, Kansas",
+      "cityKeywords": [
+        "Olathe",
+        "奧拉西"
+      ],
+      "media": [
+        "戶外雕塑",
+        "一年期展覽",
+        "城市公共藝術"
+      ],
+      "works": "2027 Olathe Outdoor Sculpture Series｜US$2,500／件｜截止 2026.12.11",
+      "comment": "為 Olathe 市中心徵選可安全戶外展示一年的既有原創雕塑；每件入選作品提供 US$2,500 租借酬金。",
+      "website": "https://opportunities.wearecreativewest.org/opportunity/18368/CAFE",
+      "workPage": "https://opportunities.wearecreativewest.org/opportunity/18368/CAFE",
+      "photo": "https://image.thum.io/get/width/1200/crop/800/noanimate/https://opportunities.wearecreativewest.org/opportunity/18368/CAFE",
+      "artistStatement": "為 Olathe 市中心徵選可安全戶外展示一年的既有原創雕塑；每件入選作品提供 US$2,500 租借酬金。",
+      "artistStatementSource": "https://opportunities.wearecreativewest.org/opportunity/18368/CAFE",
+      "classicTitle": "2027 Olathe Outdoor Sculpture Series",
+      "classicImage": "https://image.thum.io/get/width/1200/crop/800/noanimate/https://opportunities.wearecreativewest.org/opportunity/18368/CAFE",
+      "classicDesc": "為 Olathe 市中心徵選可安全戶外展示一年的既有原創雕塑；每件入選作品提供 US$2,500 租借酬金。",
+      "deadline": "2026-12-11T23:59:59-06:00",
+      "deadlineLabel": "截止 2026.12.11",
+      "deadlineTimezone": "America/Chicago",
+      "deadlinePrecision": "date",
+      "organizer": "City of Olathe",
+      "eligibility": "全球 18 歲以上藝術家；作品須為原創、完成並適合公共戶外展示",
+      "budget": "US$2,500／件",
+      "applicationFee": "US$10",
+      "relatedByCity": []
+    }
+  ]
+}

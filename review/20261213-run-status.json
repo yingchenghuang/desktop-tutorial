@@ -1,0 +1,76 @@
+{
+  "runDate": "2026-12-13",
+  "generatedAt": "2026-12-13T05:34:00+08:00",
+  "overallComplete": false,
+  "lastCompleteDailyDate": "2026-12-02",
+  "today": {
+    "publicArt": {
+      "total": 0,
+      "current": 0,
+      "globalClassic": 0,
+      "germanClassic": 0,
+      "target": 20
+    },
+    "competitions": {
+      "added": 5,
+      "target": 5
+    },
+    "exhibitions": {
+      "added": 0,
+      "target": 5
+    },
+    "notionAdded": {
+      "publicArt": 0,
+      "competitions": 5,
+      "exhibitions": 0
+    }
+  },
+  "pendingDates": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+  ],
+  "pendingCounts": {
+    "publicArt": 360,
+    "competitions": 85,
+    "exhibitions": 90
+  },
+  "competitionValidation": {
+    "before": 78,
+    "expiredRemoved": 2,
+    "added": 5,
+    "activeEntries": 81,
+    "expiredRemaining": 0,
+    "deadlineParseFailures": 0,
+    "timezoneOffsetFailures": 0,
+    "dedupeDuplicates": 0,
+    "cityKeywordMissing": 0,
+    "imageMissing": 0,
+    "sourceMissing": 0
+  },
+  "publication": {
+    "contentAdded": true,
+    "scope": "competition-only",
+    "reason": "僅5筆競圖完成實質與圖像驗收；公共藝術與國際展覽仍未足額，不宣稱整體完成。"
+  },
+  "expiredArchive": "data/competition-expired-archive-20261213.json",
+  "notion": {
+    "status": "pending-after-github-commit",
+    "expectedCompetitionPages": 5
+  }
+}

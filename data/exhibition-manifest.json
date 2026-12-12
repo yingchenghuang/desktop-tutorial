@@ -1,6 +1,6 @@
 {
-  "version": "20261212-gap-audit-r161",
-  "generatedAt": "2026-12-12T05:15:00+08:00",
+  "version": "20261213-competitions-r162",
+  "generatedAt": "2026-12-13T05:34:00+08:00",
   "files": [
     "exhibitions.json",
     "exhibitions-galleriesnow-backfill-20261119-01.json",
@@ -21,11 +21,11 @@
   "addedToday": 0,
   "officialSourceEntries": 68,
   "imageEntries": 75,
-  "note": "12/12 GalleriesNow入口回讀受阻，未將未核展覽列入完成數；11/24–11/30及12/3–12/12共17個缺日保留。既有294筆與歷史專題不變。",
+  "note": "12/13未將未完成圖像與展期核對的展覽列入完成數；11/24–11/30及12/3–12/13共18個缺日保留。既有294筆與歷史專題不變。",
   "weeklyTarget": 5,
   "backfilledEntries": 209,
   "backfillSourcePeriod": "2026-11-03 至 2026-11-10",
-  "sourceCheckedDate": "2026-12-12",
+  "sourceCheckedDate": "2026-12-13",
   "imageSourceEntries": 224,
   "linkedImageEntries": 219,
   "sourcePendingEntries": 10,
@@ -46,6 +46,7 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ]
 }
