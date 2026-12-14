@@ -1,28 +1,29 @@
 {
-  "version": "20261213-competitions-r162",
-  "generatedAt": "2026-12-13T05:34:00+08:00",
+  "version": "20261215-maintenance-r163",
+  "generatedAt": "2026-12-15T04:55:27+08:00",
   "files": [
     "competitions.json"
   ],
-  "activeEntries": 81,
-  "addedToday": 5,
-  "addedThisRun": 5,
-  "expiredRemoved": 2,
+  "activeEntries": 78,
+  "addedToday": 0,
+  "addedThisRun": 0,
+  "expiredRemoved": 3,
   "expiredRemovedIds": [
-    "competition-2026-11-21-05",
-    "competition-2026-10-18-01"
+    "competition-2026-11-11-04",
+    "competition-2026-12-02-04",
+    "competition-2026-12-02-05"
   ],
   "duplicateRemoved": 0,
   "duplicateRemovedIds": [],
   "counts": {
-    "total": 81,
-    "active": 81
+    "total": 78,
+    "active": 78
   },
   "germanAddedToday": 0,
   "scopeRemoved": 0,
   "inferredTimezoneEntries": 0,
   "timezoneCorrections": [],
-  "note": "12/13新增5筆完成官方條款、圖像與去重驗收的未截止公共藝術徵件；移除2筆已超過實際截止瞬間的有效清單項目並保留於獨立歷史檔。公共藝術20件與國際展覽5件今日尚未完成，缺日保留。",
+  "note": "12/15完成有效清單截止瞬間稽核，移除3筆逾期並保留歷史；12/14與12/15尚未新增5筆競圖，缺日保留。公共藝術20件與國際展覽5件亦尚未完成。",
   "restoredExisting": 0,
   "restoredExistingIds": [],
   "existingCorrected": 0,
@@ -44,6 +45,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15"
   ]
 }
