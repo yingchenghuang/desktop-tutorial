@@ -1,6 +1,6 @@
 {
-  "version": "publicspace-20261215-automated",
-  "generatedAt": "2026-12-15T01:36:03+08:00",
+  "version": "publicspace-20261216-automated",
+  "generatedAt": "2026-12-16T05:47:38+08:00",
   "files": [
     "publicspace-special-20261117.json",
     "publicspace-catalog.json"
@@ -14,7 +14,7 @@
   "excludedFromDailyPublicArt": true,
   "excludedFromCompetitions": true,
   "note": "官方專題候選案例自動採集並保存圖庫外連；Notion已同步數量依前次人工查核維持，新增案例需另行同步；逐張視覺檢驗及影像權利仍待完成。",
-  "autoDiscoveredUrls": 0,
+  "autoDiscoveredUrls": 250,
   "autoImportedEntries": 248,
   "humanReviewRequired": true,
   "imageRecords": 248,
