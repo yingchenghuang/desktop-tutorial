@@ -1,6 +1,6 @@
 {
-  "version": "20261215-maintenance-r163",
-  "generatedAt": "2026-12-15T04:55:27+08:00",
+  "version": "20261216-maintenance-r164",
+  "generatedAt": "2026-12-16T04:57:35+08:00",
   "files": [
     "exhibitions.json",
     "exhibitions-galleriesnow-backfill-20261119-01.json",
@@ -21,7 +21,7 @@
   "addedToday": 0,
   "officialSourceEntries": 68,
   "imageEntries": 75,
-  "note": "截至12/15，12/14與12/15國際展覽每日5件尚未完成；缺日保留，不以其他資料流替代。",
+  "note": "截至12/16，當日國際展覽每日5件尚未完成；缺日保留，不以其他資料流替代。",
   "weeklyTarget": 5,
   "backfilledEntries": 209,
   "backfillSourcePeriod": "2026-11-03 至 2026-11-10",
@@ -49,6 +49,7 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ]
 }
