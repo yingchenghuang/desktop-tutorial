@@ -1,13 +1,13 @@
 {
-  "version": "20261215-maintenance-r163",
-  "generatedAt": "2026-12-15T04:55:27+08:00",
+  "version": "20261216-maintenance-r164",
+  "generatedAt": "2026-12-16T04:57:35+08:00",
   "files": [
     "competitions.json"
   ],
-  "activeEntries": 78,
+  "activeEntries": 76,
   "addedToday": 0,
   "addedThisRun": 0,
-  "expiredRemoved": 3,
+  "expiredRemoved": 2,
   "expiredRemovedIds": [
     "competition-2026-11-11-04",
     "competition-2026-12-02-04",
@@ -23,7 +23,7 @@
   "scopeRemoved": 0,
   "inferredTimezoneEntries": 0,
   "timezoneCorrections": [],
-  "note": "12/15完成有效清單截止瞬間稽核，移除3筆逾期並保留歷史；12/14與12/15尚未新增5筆競圖，缺日保留。公共藝術20件與國際展覽5件亦尚未完成。",
+  "note": "12/16依含時區截止瞬間移除2筆逾期項，保留78筆中的76筆有效項；今日新增0/5，未宣稱完成。",
   "restoredExisting": 0,
   "restoredExistingIds": [],
   "existingCorrected": 0,
