@@ -5,9 +5,8 @@
     "addedThisRun": 0,
     "expiredRemoved": 2,
     "expiredRemovedIds": [
-      "competition-2026-11-11-04",
-      "competition-2026-12-02-04",
-      "competition-2026-12-02-05"
+      "competition-2026-11-18-03",
+      "competition-2026-11-15-02"
     ],
     "duplicateRemoved": 0,
     "duplicateRemovedIds": [],
@@ -15,8 +14,8 @@
     "note": "2026-12-16僅完成有效期限維護；今日新增競圖0/5，未宣稱完成。",
     "generatedAt": "2026-12-16T04:57:35+08:00",
     "version": "20261216-maintenance-r164",
-    "date": "2026-12-15",
-    "total": 78
+    "date": "2026-12-16",
+    "total": 76
   },
   "entries": [
     {
