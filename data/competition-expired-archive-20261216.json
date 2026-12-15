@@ -1,0 +1,90 @@
+{
+  "version": "20261216-maintenance-r164",
+  "generatedAt": "2026-12-16T04:57:35+08:00",
+  "reason": "依實際含時區截止瞬間自有效清單移除；保留完整歷史，不計今日新增。",
+  "entries": [
+    {
+      "id": "competition-2026-11-18-03",
+      "dedupeKey": "opportunity:clark-county-public-arts-office:2027-artist-in-residence-at-wetlands-park:las-vegas:20261118",
+      "name": "03｜Clark County Public Arts Office｜2027 Artist in Residence at Wetlands Park",
+      "category": "公開徵件",
+      "tier": "競圖資料庫",
+      "region": "西方",
+      "country": "美國 / Las Vegas",
+      "cityKeywords": [
+        "Las Vegas",
+        "拉斯維加斯"
+      ],
+      "media": [
+        "裝置",
+        "建築/場域"
+      ],
+      "works": "2027 Artist in Residence at Wetlands Park｜截止 2026-12-14",
+      "comment": "2027年2月27日至4月25日濕地公園駐地創作；公告稱12月14日午夜PST，依該日期結束推定",
+      "website": "https://clarkcountynvpublicarts.submittable.com/submit",
+      "workPage": "https://clarkcountynvpublicarts.submittable.com/submit",
+      "photo": "https://image.thum.io/get/width/1200/crop/800/noanimate/https://clarkcountynvpublicarts.submittable.com/submit",
+      "classicImage": "https://image.thum.io/get/width/1200/crop/800/noanimate/https://clarkcountynvpublicarts.submittable.com/submit",
+      "classicTitle": "2027 Artist in Residence at Wetlands Park",
+      "classicDesc": "2027年2月27日至4月25日濕地公園駐地創作；公告稱12月14日午夜PST，依該日期結束推定。資格：需完成40小時現地研究、至少15小時對公眾開放、工作坊及作品，其他資格依報名頁。預算：US$3,400（40小時現地研究、工作坊與一件園區作品）。申請費：免費（建立Submittable帳號）。截止：2026-12-14T23:59:59-08:00（America/Los_Angeles）。",
+      "artistStatement": "公開徵件，尚未實現作品。",
+      "artistStatementSource": "https://clarkcountynvpublicarts.submittable.com/submit",
+      "status": "官方來源",
+      "updated": "2026-11-18",
+      "deadline": "2026-12-14T23:59:59-08:00",
+      "deadlineTimezone": "America/Los_Angeles",
+      "deadlinePrecision": "date",
+      "organizer": "Clark County Public Arts Office",
+      "eligibility": "需完成40小時現地研究、至少15小時對公眾開放、工作坊及作品，其他資格依報名頁",
+      "budget": "US$3,400（40小時現地研究、工作坊與一件園區作品）",
+      "applicationFee": "免費（建立Submittable帳號）",
+      "relatedByCity": [],
+      "sourceCheckedDate": "2026-11-18",
+      "imageVerification": "官方徵件公告頁面預覽，非完成作品攝影",
+      "imageKind": "公開徵件頁面預覽",
+      "imageRights": "主辦機構頁面預覽，圖像權利依官方說明",
+      "collectionDate": "2026-11-18"
+    },
+    {
+      "id": "competition-2026-11-15-02",
+      "dedupeKey": "opportunity:friends-of-the-arts-city-of-st-louis-park:dakota-bridge-public-art:st-louis-park:2026",
+      "name": "02｜Friends of the Arts / City of St. Louis Park｜Dakota Bridge Public Art",
+      "category": "公開徵件",
+      "tier": "競圖資料庫",
+      "region": "北美",
+      "country": "美國 / St. Louis Park",
+      "cityKeywords": [
+        "St. Louis Park",
+        "聖路易斯帕克"
+      ],
+      "media": [
+        "公共藝術委託"
+      ],
+      "works": "Dakota Bridge Public Art｜截止 2026-12-14T23:59:59-06:00",
+      "comment": "為Dakota Avenue自行車道與橋梁廊道徵求一件公共藝術。",
+      "website": "https://static1.squarespace.com/static/5c8ac6c9a09a7e292fb9306f/t/6aea37ede4843776920bef3f/1793734637547/Dakota%2BBridge%2BArtwork%2BRFQ%2BFinal%2B102926.pdf",
+      "workPage": "https://static1.squarespace.com/static/5c8ac6c9a09a7e292fb9306f/t/6aea37ede4843776920bef3f/1793734637547/Dakota%2BBridge%2BArtwork%2BRFQ%2BFinal%2B102926.pdf",
+      "photo": "https://image.thum.io/get/width/1200/crop/800/noanimate/https://static1.squarespace.com/static/5c8ac6c9a09a7e292fb9306f/t/6aea37ede4843776920bef3f/1793734637547/Dakota%2BBridge%2BArtwork%2BRFQ%2BFinal%2B102926.pdf",
+      "classicImage": "https://image.thum.io/get/width/1200/crop/800/noanimate/https://static1.squarespace.com/static/5c8ac6c9a09a7e292fb9306f/t/6aea37ede4843776920bef3f/1793734637547/Dakota%2BBridge%2BArtwork%2BRFQ%2BFinal%2B102926.pdf",
+      "classicTitle": "Dakota Bridge Public Art",
+      "classicDesc": "為Dakota Avenue自行車道與橋梁廊道徵求一件公共藝術。 預算：US$66,000，含藝術家時間、旅行、材料、安裝與社區參與。資格：藝術家或藝術團隊；完整地域資格依官方RFQ。申請費：未公開（官方摘要未列）。",
+      "artistStatement": "公開徵件，尚未實現作品。",
+      "artistStatementSource": "https://static1.squarespace.com/static/5c8ac6c9a09a7e292fb9306f/t/6aea37ede4843776920bef3f/1793734637547/Dakota%2BBridge%2BArtwork%2BRFQ%2BFinal%2B102926.pdf",
+      "status": "官方／主辦授權來源",
+      "updated": "2026-11-15",
+      "deadline": "2026-12-14T23:59:59-06:00",
+      "deadlineTimezone": "America/Chicago",
+      "deadlinePrecision": "date",
+      "organizer": "Friends of the Arts / City of St. Louis Park",
+      "budget": "US$66,000，含藝術家時間、旅行、材料、安裝與社區參與",
+      "eligibility": "藝術家或藝術團隊；完整地域資格依官方RFQ",
+      "applicationFee": "未公開（官方摘要未列）",
+      "relatedByCity": [],
+      "sourceCheckedDate": "2026-11-15",
+      "imageVerification": "徵件來源頁面預覽；非完成作品攝影",
+      "imageKind": "公開徵件頁面預覽",
+      "imageRights": "圖片著作權依來源頁面",
+      "collectionDate": "2026-11-15"
+    }
+  ]
+}
