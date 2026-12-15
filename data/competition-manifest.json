@@ -9,15 +9,14 @@
   "addedThisRun": 0,
   "expiredRemoved": 2,
   "expiredRemovedIds": [
-    "competition-2026-11-11-04",
-    "competition-2026-12-02-04",
-    "competition-2026-12-02-05"
+    "competition-2026-11-18-03",
+    "competition-2026-11-15-02"
   ],
   "duplicateRemoved": 0,
   "duplicateRemovedIds": [],
   "counts": {
-    "total": 78,
-    "active": 78
+    "total": 76,
+    "active": 76
   },
   "germanAddedToday": 0,
   "scopeRemoved": 0,
@@ -47,6 +46,7 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ]
 }
