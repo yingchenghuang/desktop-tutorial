@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T04:57:35+08:00",
+  "status": "partial",
+  "lastCompleteDailyDate": "2026-12-02",
+  "publicArt": {
+    "addedToday": 0,
+    "target": 20,
+    "distribution": {
+      "current": 0,
+      "globalClassic": 0,
+      "germanClassic": 0
+    },
+    "pending": true
+  },
+  "competitions": {
+    "addedToday": 0,
+    "target": 5,
+    "activeEntries": 76,
+    "expiredRemoved": 2,
+    "expiredIds": [
+      "competition-2026-11-18-03",
+      "competition-2026-11-15-02"
+    ],
+    "deadlineParseFailures": 0,
+    "timezoneMissing": 0,
+    "cityKeywordsMissing": 0,
+    "pending": true
+  },
+  "exhibitions": {
+    "addedToday": 0,
+    "target": 5,
+    "pending": true
+  },
+  "notion": {
+    "publicArt": 0,
+    "competitions": 0,
+    "exhibitions": 0,
+    "duplicates": 0,
+    "verifiedBy": "No 2026-12-16 pages created in this run"
+  },
+  "pendingDates": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+  ],
+  "note": "本次只完成現行競圖有效性維護與公開缺口標記；未宣稱每日內容完成。固定來源逐站巡查、內容製作與Notion同步未完成。"
+}
