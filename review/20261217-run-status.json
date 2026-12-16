@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T05:04:06+08:00",
+  "status": "partial",
+  "lastCompleteDailyDate": "2026-12-02",
+  "publicArt": {
+    "addedToday": 0,
+    "target": 20,
+    "distribution": {
+      "current": 0,
+      "globalClassic": 0,
+      "germanClassic": 0
+    },
+    "missingToday": 20
+  },
+  "competitions": {
+    "activeEntries": 72,
+    "addedToday": 0,
+    "target": 5,
+    "expiredRemoved": 4,
+    "expiredRemaining": 0,
+    "deadlineParseFailures": 0,
+    "deadlineTimezoneMissing": 0,
+    "cityKeywordsMissing": 0
+  },
+  "exhibitions": {
+    "addedToday": 0,
+    "target": 5
+  },
+  "notion": {
+    "addedPublicArt": 0,
+    "addedCompetitions": 0,
+    "addedExhibitions": 0,
+    "verification": "以頁面ID範圍搜尋2026-12-17未取得可證明的今日完整批次；未寫入、未宣稱完成。"
+  },
+  "pending": {
+    "dates": 22,
+    "publicArtEntries": 440,
+    "competitionEntries": 105,
+    "exhibitionEntries": 110
+  },
+  "fixedSourceScan": {
+    "completed": false,
+    "note": "本次未完成28站逐站正文巡查，不宣稱全部來源已查核。"
+  },
+  "validation": {
+    "newDedupeDuplicates": 0,
+    "requiredFieldsCheckedForNewEntries": "not-applicable-no-new-entries",
+    "pagesEndpoints": "pending-deployment-readback"
+  },
+  "note": "本次只完成期限維護及公開缺漏標示；未以競圖或維護日期取代每日公共藝術。"
+}
