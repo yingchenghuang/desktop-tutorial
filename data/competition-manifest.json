@@ -1,28 +1,30 @@
 {
-  "version": "20261216-maintenance-r164",
-  "generatedAt": "2026-12-16T04:57:35+08:00",
+  "version": "20261217-maintenance-r165",
+  "generatedAt": "2026-12-17T05:04:06+08:00",
   "files": [
     "competitions.json"
   ],
-  "activeEntries": 76,
+  "activeEntries": 72,
   "addedToday": 0,
   "addedThisRun": 0,
-  "expiredRemoved": 2,
+  "expiredRemoved": 4,
   "expiredRemovedIds": [
-    "competition-2026-11-18-03",
-    "competition-2026-11-15-02"
+    "competition-2026-11-12-02",
+    "competition-2026-11-10-04",
+    "competition-2026-11-07-03",
+    "competition-2026-10-30-03"
   ],
   "duplicateRemoved": 0,
   "duplicateRemovedIds": [],
   "counts": {
-    "total": 76,
-    "active": 76
+    "total": 72,
+    "active": 72
   },
   "germanAddedToday": 0,
   "scopeRemoved": 0,
   "inferredTimezoneEntries": 0,
   "timezoneCorrections": [],
-  "note": "12/16依含時區截止瞬間移除2筆逾期項，保留78筆中的76筆有效項；今日新增0/5，未宣稱完成。",
+  "note": "12/17依含時區截止瞬間移除4筆逾期項，保留72筆有效項；今日新增0/5，未宣稱完成。",
   "restoredExisting": 0,
   "restoredExistingIds": [],
   "existingCorrected": 0,
@@ -47,6 +49,7 @@
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ]
 }
