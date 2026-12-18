@@ -1,23 +1,22 @@
 {
   "meta": {
-    "activeEntries": 72,
+    "activeEntries": 69,
     "addedToday": 0,
     "addedThisRun": 0,
-    "expiredRemoved": 4,
+    "expiredRemoved": 3,
     "expiredRemovedIds": [
-      "competition-2026-11-12-02",
-      "competition-2026-11-10-04",
-      "competition-2026-11-07-03",
-      "competition-2026-10-30-03"
+      "competition-2026-11-21-04",
+      "competition-2026-11-18-02",
+      "competition-2026-10-24-05"
     ],
     "duplicateRemoved": 0,
     "duplicateRemovedIds": [],
     "source": "政府、公共藝術機構與正式申請平台",
-    "note": "2026-12-17僅完成有效期限維護；今日新增競圖0/5，未宣稱完成。",
-    "generatedAt": "2026-12-17T05:04:06+08:00",
-    "version": "20261217-maintenance-r165",
-    "date": "2026-12-17",
-    "total": 72
+    "note": "2026-12-19僅完成有效期限維護；今日新增競圖0/5，未宣稱完成。",
+    "generatedAt": "2026-12-19T05:00:25+08:00",
+    "version": "20261219-maintenance-r166",
+    "date": "2026-12-19",
+    "total": 69
   },
   "entries": [
     {
@@ -359,72 +358,6 @@
       "imageProcessing": "等比例縮至最長邊1100px，JPEG壓縮；未另裁切。"
     },
     {
-      "name": "04｜MBZUAI｜新文化中心中庭懸吊雕塑／裝置國際RFQ",
-      "category": "公開徵件",
-      "tier": "競圖資料庫",
-      "region": "南亞/中東",
-      "country": "阿拉伯聯合大公國 / Abu Dhabi",
-      "cityKeywords": [
-        "Abu Dhabi",
-        "阿布達比"
-      ],
-      "media": [
-        "裝置",
-        "雕塑",
-        "建築/場域"
-      ],
-      "works": "新文化中心中庭懸吊雕塑／裝置國際RFQ｜未定",
-      "comment": "面向全球的兩階段公共藝術委託，第一階段提交英文意向、履歷和至少三件大型已完成案例，單一PDF上限100MB，此階段不交設計。新文化中心預定2027年啟用。作品主題可回應阿聯文化、AI科學或藝術與計算史。",
-      "website": "https://mbzuai.ac.ae/campus-community/artworks-special-collections/open-call",
-      "workPage": "https://mbzuai.ac.ae/campus-community/artworks-special-collections/open-call",
-      "photo": "https://yingchenghuang.github.io/desktop-tutorial/assets/images/daily-20261121/competition-2026-11-21-04.jpg",
-      "classicImage": "https://yingchenghuang.github.io/desktop-tutorial/assets/images/daily-20261121/competition-2026-11-21-04.jpg",
-      "classicTitle": "新文化中心中庭懸吊雕塑／裝置國際RFQ｜未定",
-      "classicDesc": "面向全球的兩階段公共藝術委託，第一階段提交英文意向、履歷和至少三件大型已完成案例，單一PDF上限100MB，此階段不交設計。新文化中心預定2027年啟用。作品主題可回應阿聯文化、AI科學或藝術與計算史。 室內中庭約192立方公尺，最大6公尺高、4乘8公尺；詳細圖面供入選者簽NDA後取得。",
-      "artistStatement": "面向全球的兩階段公共藝術委託，第一階段提交英文意向、履歷和至少三件大型已完成案例，單一PDF上限100MB，此階段不交設計。新文化中心預定2027年啟用。作品主題可回應阿聯文化、AI科學或藝術與計算史。",
-      "artistStatementSource": "https://mbzuai.ac.ae/campus-community/artworks-special-collections/open-call",
-      "status": "官方來源",
-      "updated": "2026-11-21",
-      "collectionDate": "2026-11-21",
-      "material": "懸吊雕塑或中庭裝置",
-      "accessNote": "室內中庭約192立方公尺，最大6公尺高、4乘8公尺；詳細圖面供入選者簽NDA後取得。",
-      "imageSourceUrl": "https://canvasonline.com/mbzuai-announces-international-open-call-for-public-artwork/",
-      "imageOriginalUrl": "https://canvasonline.com/wp-content/uploads/2026/11/mbzuai-1140.jpg",
-      "imageCredit": "Image courtesy of MBZUAI；刊載於Canvas（2026-11-20），原文未列攝影者",
-      "imageRights": "原來源保留著作權；未查得開放再利用授權，不宣稱已取得再授權。本站為研究索引提供等比例JPEG預覽，原圖與完整圖說見來源。",
-      "imageDisplayPolicy": "display",
-      "imageVerification": "已下載解碼並逐張檢視作品對應；不代表圖像已獲開放授權",
-      "statementType": "第一方資料繁體中文整理，非逐字引言",
-      "sourceCheckedDate": "2026-11-21",
-      "reviewedAt": "2026-11-21",
-      "relatedByCity": [],
-      "id": "competition-2026-11-21-04",
-      "dedupeKey": "opportunity:mbzuai-rfq-aasc001-2026",
-      "deadline": "2026-12-18T17:00:00+04:00",
-      "deadlineTimezone": "Asia/Dubai",
-      "deadlinePrecision": "datetime",
-      "deadlineLabel": "2026-12-18 17:00 GST",
-      "organizer": "MBZUAI Art, Archives and Special Collections",
-      "eligibility": "全球18歲以上專業藝術家、團隊或集體；具相當規模、預算及技術複雜度的交付經驗。團隊指定一名聯絡人。評審、承辦員工及其近親不得參與；既有校方關係須揭露。",
-      "budget": "最高 USD 250,000，含所有費用；第二階段每位／組 USD 5,000提案酬金另計；合理經濟艙場勘與住宿由校方提供",
-      "applicationFee": "官方未公開；第一階段備件成本自理",
-      "opportunityType": "公共藝術兩階段公開預審",
-      "imageCaption": "校方提供的校園環境照片，由Canvas刊載；非新文化中心完工照或已完成藝術品",
-      "budgetSource": "https://mbzuai.ac.ae/content/media/2026-11/mbzuai-open-call-stage-1-rfq.pdf",
-      "termsNote": "正式RFQ規定校方取得作品及全部智慧財產權；作品位置得調整。簽約前須詳讀完整第11節。",
-      "researchSources": [
-        {
-          "label": "官方完整RFQ，六頁",
-          "url": "https://mbzuai.ac.ae/content/media/2026-11/mbzuai-open-call-stage-1-rfq.pdf"
-        }
-      ],
-      "imageCachedPath": "assets/images/daily-20261121/competition-2026-11-21-04.jpg",
-      "imageFallbacks": [
-        "https://canvasonline.com/wp-content/uploads/2026/11/mbzuai-1140.jpg"
-      ],
-      "imageProcessing": "等比例縮至最長邊1100px，JPEG壓縮；未另裁切。原來源可能已使用取景或裁框。"
-    },
-    {
       "id": "competition-2026-11-20-03",
       "dedupeKey": "opportunity:forecast-beltline-station-development-2026",
       "name": "03｜Forecast Public Art / City of St. Louis Park｜Beltline Station Development 公共藝術委託",
@@ -514,48 +447,6 @@
       "imageRights": "未核得公開再利用授權，前台僅提供官方原頁圖像連結。",
       "imageDisplayPolicy": "link-only",
       "relatedByCity": []
-    },
-    {
-      "id": "competition-2026-11-18-02",
-      "dedupeKey": "opportunity:city-of-gainesville-cultural-affairs-division:city-hall-plaza-exterior-wall-sculpture-acquisition:gainesville:20261118",
-      "name": "02｜City of Gainesville Cultural Affairs Division｜City Hall Plaza Exterior Wall Sculpture Acquisition",
-      "category": "公開徵件",
-      "tier": "競圖資料庫",
-      "region": "西方",
-      "country": "美國 / Gainesville",
-      "cityKeywords": [
-        "Gainesville",
-        "蓋恩斯維爾"
-      ],
-      "media": [
-        "裝置",
-        "建築/場域"
-      ],
-      "works": "City Hall Plaza Exterior Wall Sculpture Acquisition｜截止 2026-12-16",
-      "comment": "購藏既有戶外壁面雕塑；官方僅公布12月16日日期，截止推定當地當日末秒",
-      "website": "https://www.gainesvillefl.gov/News-articles/City-Hall-wall-artwork",
-      "workPage": "https://www.gainesvillefl.gov/News-articles/City-Hall-wall-artwork",
-      "photo": "https://image.thum.io/get/width/1200/crop/800/noanimate/https://www.gainesvillefl.gov/News-articles/City-Hall-wall-artwork",
-      "classicImage": "https://image.thum.io/get/width/1200/crop/800/noanimate/https://www.gainesvillefl.gov/News-articles/City-Hall-wall-artwork",
-      "classicTitle": "City Hall Plaza Exterior Wall Sculpture Acquisition",
-      "classicDesc": "購藏既有戶外壁面雕塑；官方僅公布12月16日日期，截止推定當地當日末秒。資格：專業藝術家或團隊；需提報可長期戶外設置的既有立體作品。預算：US$15,000（購藏、材料及安裝等全包）。申請費：未公開。截止：2026-12-16T23:59:59-05:00（America/New_York）。",
-      "artistStatement": "公開徵件，尚未實現作品。",
-      "artistStatementSource": "https://www.gainesvillefl.gov/News-articles/City-Hall-wall-artwork",
-      "status": "官方來源",
-      "updated": "2026-11-18",
-      "deadline": "2026-12-16T23:59:59-05:00",
-      "deadlineTimezone": "America/New_York",
-      "deadlinePrecision": "date",
-      "organizer": "City of Gainesville Cultural Affairs Division",
-      "eligibility": "專業藝術家或團隊；需提報可長期戶外設置的既有立體作品",
-      "budget": "US$15,000（購藏、材料及安裝等全包）",
-      "applicationFee": "未公開",
-      "relatedByCity": [],
-      "sourceCheckedDate": "2026-11-18",
-      "imageVerification": "官方徵件公告頁面預覽，非完成作品攝影",
-      "imageKind": "公開徵件頁面預覽",
-      "imageRights": "主辦機構頁面預覽，圖像權利依官方說明",
-      "collectionDate": "2026-11-18"
     },
     {
       "id": "competition-2026-11-18-04",
@@ -2016,46 +1907,6 @@
       "eligibility": "限居住於 Glendale 100 英里範圍內的藝術家；須具大型、永久、二維戶外藝術經驗",
       "budget": "最高 US$18,000；三名決選者各 US$800",
       "applicationFee": "US$0",
-      "relatedByCity": [],
-      "sourceCheckedAt": "2026-10-24T05:28:00+08:00"
-    },
-    {
-      "id": "competition-2026-10-24-05",
-      "dedupeKey": "call:https://www.srcity.org/743/arts-culture",
-      "name": "05｜City of Santa Rosa Public Art Program｜2027–2029 Santa Rosa Public Art Walk",
-      "category": "公開徵件",
-      "tier": "競圖資料庫",
-      "region": "西方",
-      "country": "美國 / Santa Rosa, California",
-      "cityKeywords": [
-        "Santa Rosa",
-        "聖羅莎"
-      ],
-      "media": [
-        "戶外臨時裝置",
-        "雕塑展陳",
-        "城市藝術步道"
-      ],
-      "works": "2027–2029 Santa Rosa Public Art Walk",
-      "comment": "在 Santa Rosa 市中心與 Railroad Square 徵集最多十件已完成戶外作品，預計 2027 年 10 月至 2029 年 9 月展示。",
-      "website": "https://www.srcity.org/743/Arts-Culture",
-      "workPage": "https://www.srcity.org/743/Arts-Culture",
-      "photo": "https://image.thum.io/get/width/1200/crop/800/noanimate/https://www.srcity.org/743/Arts-Culture",
-      "classicImage": "https://image.thum.io/get/width/1200/crop/800/noanimate/https://www.srcity.org/743/Arts-Culture",
-      "classicTitle": "2027–2029 Santa Rosa Public Art Walk",
-      "classicDesc": "官方徵件／場域參考影像；非已完成作品。",
-      "artistStatement": "官方徵件重點整理：在 Santa Rosa 市中心與 Railroad Square 徵集最多十件已完成戶外作品，預計 2027 年 10 月至 2029 年 9 月展示。",
-      "artistStatementSource": "https://www.srcity.org/743/Arts-Culture",
-      "status": "官方來源",
-      "updated": "2026-10-24",
-      "deadline": "2026-12-16T23:59:59-08:00",
-      "deadlineLabel": "截止 2026.12.16",
-      "deadlineTimezone": "America/Los_Angeles",
-      "deadlinePrecision": "date",
-      "organizer": "City of Santa Rosa Public Art Program",
-      "eligibility": "限居住或工作於美國且年滿 18 歲的藝術家或團隊；僅接受已完成的原創作品",
-      "budget": "每件 US$5,000 展示津貼",
-      "applicationFee": "未公開",
       "relatedByCity": [],
       "sourceCheckedAt": "2026-10-24T05:28:00+08:00"
     },
