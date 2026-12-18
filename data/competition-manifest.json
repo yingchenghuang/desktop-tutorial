@@ -1,18 +1,17 @@
 {
-  "version": "20261217-maintenance-r165",
-  "generatedAt": "2026-12-17T05:04:06+08:00",
+  "version": "20261219-maintenance-r166",
+  "generatedAt": "2026-12-19T05:00:25+08:00",
   "files": [
     "competitions.json"
   ],
-  "activeEntries": 72,
+  "activeEntries": 69,
   "addedToday": 0,
   "addedThisRun": 0,
-  "expiredRemoved": 4,
+  "expiredRemoved": 3,
   "expiredRemovedIds": [
-    "competition-2026-11-12-02",
-    "competition-2026-11-10-04",
-    "competition-2026-11-07-03",
-    "competition-2026-10-30-03"
+    "competition-2026-11-21-04",
+    "competition-2026-11-18-02",
+    "competition-2026-10-24-05"
   ],
   "duplicateRemoved": 0,
   "duplicateRemovedIds": [],
@@ -24,7 +23,7 @@
   "scopeRemoved": 0,
   "inferredTimezoneEntries": 0,
   "timezoneCorrections": [],
-  "note": "12/17依含時區截止瞬間移除4筆逾期項，保留72筆有效項；今日新增0/5，未宣稱完成。",
+  "note": "2026-12-19僅完成期限維護：新增0/5；移除3筆已逾期項目並保留歷史。12/13已完成5筆競圖，不列競圖缺日；其餘pendingDates仍待補。",
   "restoredExisting": 0,
   "restoredExistingIds": [],
   "existingCorrected": 0,
@@ -46,10 +45,11 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
   ]
 }
