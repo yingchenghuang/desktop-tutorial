@@ -1,6 +1,6 @@
 {
-  "version": "20261219-maintenance-r166",
-  "generatedAt": "2026-12-19T05:00:25+08:00",
+  "version": "20261220-maintenance-r167",
+  "generatedAt": "2026-12-20T05:04:16+08:00",
   "files": [
     "exhibitions.json",
     "exhibitions-galleriesnow-backfill-20261119-01.json",
@@ -21,7 +21,7 @@
   "addedToday": 0,
   "officialSourceEntries": 68,
   "imageEntries": 75,
-  "note": "最新完整展覽日期仍為2026-12-02；2026-12-19新增0/5，未宣稱完成。pendingDates待補。",
+  "note": "最新完整展覽日期仍為2026-12-02；2026-12-20新增0/5，未宣稱完成。pendingDates待補。",
   "weeklyTarget": 5,
   "backfilledEntries": 209,
   "backfillSourcePeriod": "2026-11-03 至 2026-11-10",
@@ -53,6 +53,7 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ]
 }
