@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-20",
+  "status": "候選研究，未計入每日發布",
+  "source": "https://www.publicartfund.org/exhibitions/view/jfk-terminal-6/",
+  "note": "十件個案官方正文已查閱；Notion部分名稱及JFK來源查詢無命中，尚需全庫別名去重、逐件照片驗證及正式同步。",
+  "entries": [
+    {
+      "artist": "Teresita Fernández",
+      "title": "Blue Skies",
+      "originalDate": "2026",
+      "country": "美國 / New York",
+      "cityKeywords": [
+        "New York",
+        "紐約",
+        "Queens",
+        "皇后區"
+      ],
+      "workSite": "JFK Terminal 6 / 大廳",
+      "material": "金屬懸吊裝置",
+      "analysis": "反射式頂棚使旅客抬頭，將通行轉化為觀看。",
+      "website": "https://www.publicartfund.org/exhibitions/view/jfk-terminal-6/teresita-fernandez-blue-skies/",
+      "researchGroup": "current",
+      "status": "官方確認永久設置；機場通行限制適用",
+      "dedupeKey": "art:jfk-t6:teresita-fernandez-blue-skies:2026",
+      "imageVerification": "待取得逐件照片並驗證",
+      "publicationStatus": "pending"
+    },
+    {
+      "artist": "Haegue Yang",
+      "title": "Kaleidoscopic Voyager",
+      "originalDate": "2026",
+      "country": "美國 / New York",
+      "cityKeywords": [
+        "New York",
+        "紐約",
+        "Queens",
+        "皇后區"
+      ],
+      "workSite": "JFK Terminal 6 / 出境層",
+      "material": "金屬鈴鐺、百葉",
+      "analysis": "重複幾何與天窗光線共同形成變動的空間感知。",
+      "website": "https://www.publicartfund.org/exhibitions/view/jfk-terminal-6/haegue-yang-kaleidoscopic-voyager/",
+      "researchGroup": "current",
+      "status": "官方確認永久設置；機場通行限制適用",
+      "dedupeKey": "art:jfk-t6:haegue-yang-kaleidoscopic-voyager:2026",
+      "imageVerification": "待取得逐件照片並驗證",
+      "publicationStatus": "pending"
+    },
+    {
+      "artist": "Nevin Aladağ",
+      "title": "Pattern Kinship Clouds",
+      "originalDate": "2026",
+      "country": "美國 / New York",
+      "cityKeywords": [
+        "New York",
+        "紐約",
+        "Queens",
+        "皇后區"
+      ],
+      "workSite": "JFK Terminal 6 / 候機區",
+      "material": "圖案裝置",
+      "analysis": "將不同城市欄杆與建築紋樣組合為雲形構圖。",
+      "website": "https://www.publicartfund.org/exhibitions/view/jfk-terminal-6/nevin-aladag-pattern-kinship-clouds/",
+      "researchGroup": "current",
+      "status": "官方確認永久設置；機場通行限制適用",
+      "dedupeKey": "art:jfk-t6:nevin-aladag-pattern-kinship-clouds:2026",
+      "imageVerification": "待取得逐件照片並驗證",
+      "publicationStatus": "pending"
+    },
+    {
+      "artist": "Dyani White Hawk",
+      "title": "Under the Same Sky",
+      "originalDate": "2026",
+      "country": "美國 / New York",
+      "cityKeywords": [
+        "New York",
+        "紐約",
+        "Queens",
+        "皇后區"
+      ],
+      "workSite": "JFK Terminal 6 / 候機區",
+      "material": "地面馬賽克",
+      "analysis": "以Lakota文化的方位與星形圖案連結土地和共同體。",
+      "website": "https://www.publicartfund.org/exhibitions/view/jfk-terminal-6/dyani-white-hawk-under-the-same-sky/",
+      "researchGroup": "current",
+      "status": "官方確認永久設置；機場通行限制適用",
+      "dedupeKey": "art:jfk-t6:dyani-white-hawk-under-the-same-sky:2026",
+      "imageVerification": "待取得逐件照片並驗證",
+      "publicationStatus": "pending"
+    },
+    {
+      "artist": "Candida Alvarez",
+      "title": "Sonrisa/Smile",
+      "originalDate": "2026",
+      "country": "美國 / New York",
+      "cityKeywords": [
+        "New York",
+        "紐約",
+        "Queens",
+        "皇后區"
+      ],
+      "workSite": "JFK Terminal 6 / 入境層",
+      "material": "地面馬賽克",
+      "analysis": "將童年城市景觀與彩色玻璃記憶轉譯為地面藝術。",
+      "website": "https://www.publicartfund.org/exhibitions/view/jfk-terminal-6/candida-alvarez-sonrisa-smile/",
+      "researchGroup": "current",
+      "status": "官方確認永久設置；機場通行限制適用",
+      "dedupeKey": "art:jfk-t6:candida-alvarez-sonrisa-smile:2026",
+      "imageVerification": "待取得逐件照片並驗證",
+      "publicationStatus": "pending"
+    },
+    {
+      "artist": "Sky Hopinka",
+      "title": "Shell Mound City",
+      "originalDate": "2026",
+      "country": "美國 / New York",
+      "cityKeywords": [
+        "New York",
+        "紐約",
+        "Queens",
+        "皇后區"
+      ],
+      "workSite": "JFK Terminal 6 / 入境層",
+      "material": "攝影壁畫、陶瓷",
+      "analysis": "以城市影像和貝殼回溯原住民族與地景歷史。",
+      "website": "https://www.publicartfund.org/exhibitions/view/jfk-terminal-6/sky-hopinka-shell-mound-city/",
+      "researchGroup": "current",
+      "status": "官方確認永久設置；機場通行限制適用",
+      "dedupeKey": "art:jfk-t6:sky-hopinka-shell-mound-city:2026",
+      "imageVerification": "待取得逐件照片並驗證",
+      "publicationStatus": "pending"
+    },
+    {
+      "artist": "Charline von Heyl",
+      "title": "Stone, Paper, Scissors.",
+      "originalDate": "2026",
+      "country": "美國 / New York",
+      "cityKeywords": [
+        "New York",
+        "紐約",
+        "Queens",
+        "皇后區"
+      ],
+      "workSite": "JFK Terminal 6 / 出境層",
+      "material": "玻璃馬賽克",
+      "analysis": "把紙上拼貼的筆觸、色塊與層次轉譯至地面。",
+      "website": "https://www.publicartfund.org/exhibitions/view/jfk-terminal-6/charline-von-heyl-stone-paper-scissors/",
+      "researchGroup": "current",
+      "status": "官方確認永久設置；機場通行限制適用",
+      "dedupeKey": "art:jfk-t6:charline-von-heyl-stone-paper-scissors:2026",
+      "imageVerification": "待取得逐件照片並驗證",
+      "publicationStatus": "pending"
+    },
+    {
+      "artist": "Shara Hughes",
+      "title": "Them Apples",
+      "originalDate": "2026",
+      "country": "美國 / New York",
+      "cityKeywords": [
+        "New York",
+        "紐約",
+        "Queens",
+        "皇后區"
+      ],
+      "workSite": "JFK Terminal 6 / 入境層",
+      "material": "地面馬賽克",
+      "analysis": "以想像的曼哈頓地景將城市交通網絡轉化為樹枝。",
+      "website": "https://www.publicartfund.org/exhibitions/view/jfk-terminal-6/shara-hughes-them-apples/",
+      "researchGroup": "current",
+      "status": "官方確認永久設置；機場通行限制適用",
+      "dedupeKey": "art:jfk-t6:shara-hughes-them-apples:2026",
+      "imageVerification": "待取得逐件照片並驗證",
+      "publicationStatus": "pending"
+    },
+    {
+      "artist": "Barbara Kruger",
+      "title": "Untitled (HELLO/GOODBYE)",
+      "originalDate": "2026",
+      "country": "美國 / New York",
+      "cityKeywords": [
+        "New York",
+        "紐約",
+        "Queens",
+        "皇后區"
+      ],
+      "workSite": "JFK Terminal 6 / 出境層",
+      "material": "文字與圖像壁面裝置",
+      "analysis": "大型字體回應狹長廊道與旅客抵達離去的經驗。",
+      "website": "https://www.publicartfund.org/exhibitions/view/jfk-terminal-6/barbara-kruger-untitled-hello-goodbye/",
+      "researchGroup": "current",
+      "status": "官方確認永久設置；機場通行限制適用",
+      "dedupeKey": "art:jfk-t6:barbara-kruger-untitled-hello-goodbye:2026",
+      "imageVerification": "待取得逐件照片並驗證",
+      "publicationStatus": "pending"
+    },
+    {
+      "artist": "Laure Prouvost",
+      "title": "Migrating Hi High Birds",
+      "originalDate": "2026",
+      "country": "美國 / New York",
+      "cityKeywords": [
+        "New York",
+        "紐約",
+        "Queens",
+        "皇后區"
+      ],
+      "workSite": "JFK Terminal 6 / 候機區及入境層",
+      "material": "吹製玻璃、青銅",
+      "analysis": "懸吊鳥群與多語文字呼應跨境移動。",
+      "website": "https://www.publicartfund.org/exhibitions/view/jfk-terminal-6/laure-prouvost-migrating-hi-high-birds/",
+      "researchGroup": "current",
+      "status": "官方確認永久設置；機場通行限制適用",
+      "dedupeKey": "art:jfk-t6:laure-prouvost-migrating-hi-high-birds:2026",
+      "imageVerification": "待取得逐件照片並驗證",
+      "publicationStatus": "pending"
+    }
+  ]
+}
