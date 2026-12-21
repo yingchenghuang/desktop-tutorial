@@ -1,16 +1,17 @@
 {
-  "version": "20261220-maintenance-r167",
-  "generatedAt": "2026-12-20T05:04:16+08:00",
+  "version": "20261222-daily-r168",
+  "generatedAt": "2026-12-22T05:00:00+08:00",
   "files": [
     "backfill-december-20261201.json",
-    "backfill-december-20261202.json"
+    "backfill-december-20261202.json",
+    "backfill-december-20261222.json"
   ],
-  "totalEntries": 40,
-  "addedToday": 0,
+  "totalEntries": 60,
+  "addedToday": 20,
   "counts": {
-    "current": 20,
-    "globalClassic": 10,
-    "germanClassic": 10
+    "current": 30,
+    "globalClassic": 15,
+    "germanClassic": 15
   },
   "pendingDates": [
     "2026-11-24",
@@ -37,9 +38,10 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
-  "note": "最新完整公共藝術日期仍為2026-12-02；2026-12-20新增0/20，未宣稱完成。pendingDates均待依10/5/5規格補齊。",
-  "expectedEntries": 40,
-  "imageEntries": 40
+  "note": "最新完整公共藝術日期為2026-12-22；本日20件依10/5/5完成。pendingDates仍待逐日補齊。",
+  "expectedEntries": 60,
+  "imageEntries": 60
 }
