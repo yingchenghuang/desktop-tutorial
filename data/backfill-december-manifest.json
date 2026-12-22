@@ -1,13 +1,13 @@
 {
-  "version": "20261222-daily-r168",
-  "generatedAt": "2026-12-22T05:00:00+08:00",
+  "version": "20261223-maintenance-r169",
+  "generatedAt": "2026-12-23T05:03:29+08:00",
   "files": [
     "backfill-december-20261201.json",
     "backfill-december-20261202.json",
     "backfill-december-20261222.json"
   ],
   "totalEntries": 60,
-  "addedToday": 20,
+  "addedToday": 0,
   "counts": {
     "current": 30,
     "globalClassic": 15,
@@ -39,9 +39,10 @@
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-23"
   ],
-  "note": "最新完整公共藝術日期為2026-12-22；本日20件依10/5/5完成。pendingDates仍待逐日補齊。",
+  "note": "最新完整公共藝術日期仍為2026-12-22；2026-12-23新增0/20，尚缺10當期、5全球經典、5德語經典，未宣稱完成。pendingDates均待依10/5/5規格補齊。",
   "expectedEntries": 60,
   "imageEntries": 60
 }
