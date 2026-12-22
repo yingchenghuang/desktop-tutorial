@@ -1,12 +1,13 @@
 {
-  "version": "20261222-daily-r168",
-  "generatedAt": "2026-12-22T05:00:00+08:00",
-  "activeEntries": 69,
+  "version": "20261223-daily-r169",
+  "generatedAt": "2026-12-23T05:03:29+08:00",
+  "activeEntries": 71,
   "addedToday": 5,
-  "expiredRemoved": 2,
+  "expiredRemoved": 3,
   "expiredRemovedIds": [
-    "competition-2026-11-10-03",
-    "competition-2026-11-08-01"
+    "competition-2026-11-18-04",
+    "competition-2026-11-16-01",
+    "competition-2026-12-02-03"
   ],
-  "note": "2026-12-22新增5則，保留所有未截止項，依實際截止瞬間移除已逾期項。"
+  "note": "2026-12-23新增5則，保留所有未截止項，依實際截止瞬間移除3個已逾期項。"
 }
