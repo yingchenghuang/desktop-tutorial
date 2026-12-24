@@ -1,18 +1,19 @@
 {
-  "version": "20261223-public-art-r170",
-  "generatedAt": "2026-12-23T16:47:54.218+08:00",
+  "version": "20261225-public-art-r172",
+  "generatedAt": "2026-12-24T22:00:41.252Z",
   "files": [
     "backfill-december-20261201.json",
     "backfill-december-20261202.json",
     "backfill-december-20261222.json",
-    "backfill-december-20261223.json"
+    "backfill-december-20261223.json",
+    "backfill-december-20261225.json"
   ],
-  "totalEntries": 80,
+  "totalEntries": 100,
   "addedToday": 20,
   "counts": {
-    "current": 40,
-    "globalClassic": 20,
-    "germanClassic": 20
+    "current": 50,
+    "globalClassic": 25,
+    "germanClassic": 25
   },
   "pendingDates": [
     "2026-11-24",
@@ -41,10 +42,9 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-24",
-    "2026-12-25"
+    "2026-12-24"
   ],
-  "note": "2026-12-23新增20/20（10當期、5全球經典、5德語區經典）；當日11筆確認作品圖直連、9筆官方頁連結。其餘pendingDates仍待按10/5/5補齊。競圖獨立；未驗證部署。；12月24、25日尚無足額公共藝術批次，另列待補。",
-  "expectedEntries": 80,
-  "imageEntries": 71
+  "note": "12/25新增20件（10當期、5全球經典、5德語脈絡經典），20件有正式作品圖來源。12/24及既有缺日保留pendingDates；前台驗收另記。競圖及展覽維持獨立。",
+  "expectedEntries": 100,
+  "imageEntries": 91
 }

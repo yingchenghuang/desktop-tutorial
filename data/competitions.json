@@ -58,7 +58,15 @@
       "statementType": "第一方資料繁體中文整理，非逐字引言",
       "sourceCheckedDate": "2026-12-25",
       "reviewedAt": "2026-12-25",
-      "relatedByCity": [],
+      "relatedByCity": [
+        "public-art-2026-12-25-01",
+        "public-art-2026-12-25-02",
+        "public-art-2026-12-25-03",
+        "public-art-2026-12-25-04",
+        "public-art-2026-12-25-05",
+        "public-art-2026-12-25-07",
+        "public-art-2026-12-25-10"
+      ],
       "deadline": "2027-01-17T23:59:00-07:00",
       "deadlineTimezone": "America/Denver",
       "deadlinePrecision": "time",
@@ -113,7 +121,14 @@
       "statementType": "第一方資料繁體中文整理，非逐字引言",
       "sourceCheckedDate": "2026-12-25",
       "reviewedAt": "2026-12-25",
-      "relatedByCity": [],
+      "relatedByCity": [
+        "public-art-2026-12-25-11",
+        "public-art-2026-12-25-12",
+        "public-art-2026-12-25-13",
+        "public-art-2026-12-25-14",
+        "public-art-2026-12-25-15",
+        "public-art-2026-12-25-16"
+      ],
       "deadline": "2027-01-10T23:59:00+00:00",
       "deadlineTimezone": "Europe/London",
       "deadlinePrecision": "time",
@@ -221,7 +236,9 @@
       "statementType": "第一方資料繁體中文整理，非逐字引言",
       "sourceCheckedDate": "2026-12-25",
       "reviewedAt": "2026-12-25",
-      "relatedByCity": [],
+      "relatedByCity": [
+        "public-art-2026-12-25-06"
+      ],
       "deadline": "2027-03-12T23:59:59-07:00",
       "deadlineTimezone": "America/Denver",
       "deadlinePrecision": "date",
@@ -1250,7 +1267,15 @@
       "budget": "Minimum US$25,000 per mural location（all-inclusive）",
       "eligibility": "Artists or artist teams residing in the United States",
       "applicationFee": "未公開（官方簡章未列申請費）",
-      "relatedByCity": [],
+      "relatedByCity": [
+        "public-art-2026-12-25-01",
+        "public-art-2026-12-25-02",
+        "public-art-2026-12-25-03",
+        "public-art-2026-12-25-04",
+        "public-art-2026-12-25-05",
+        "public-art-2026-12-25-07",
+        "public-art-2026-12-25-10"
+      ],
       "sourceCheckedDate": "2026-11-15",
       "imageVerification": "徵件來源頁面預覽；非完成作品攝影",
       "imageKind": "公開徵件頁面預覽",
@@ -1561,7 +1586,14 @@
       "budget": "未公開",
       "eligibility": "各職涯階段藝術家、設計師、製作者與跨領域團隊；特別歡迎與Southwark有連結者",
       "applicationFee": "未公開",
-      "relatedByCity": [],
+      "relatedByCity": [
+        "public-art-2026-12-25-11",
+        "public-art-2026-12-25-12",
+        "public-art-2026-12-25-13",
+        "public-art-2026-12-25-14",
+        "public-art-2026-12-25-15",
+        "public-art-2026-12-25-16"
+      ],
       "imageVerification": "官方徵件正文與案名已核對；縮圖為官方頁面預覽，非作品完成照",
       "imageKind": "官方徵件頁面預覽"
     },
@@ -2205,7 +2237,15 @@
       "eligibility": "全球各程度攝影創作者；接受底片、掃描、螢幕擷取、數位與手機攝影，不接受錄像",
       "budget": "未公開",
       "applicationFee": "US$10",
-      "relatedByCity": []
+      "relatedByCity": [
+        "public-art-2026-12-25-01",
+        "public-art-2026-12-25-02",
+        "public-art-2026-12-25-03",
+        "public-art-2026-12-25-04",
+        "public-art-2026-12-25-05",
+        "public-art-2026-12-25-07",
+        "public-art-2026-12-25-10"
+      ]
     },
     {
       "category": "公開徵件",
@@ -3283,7 +3323,15 @@
       "statementType": "官方資料繁體中文整理，非逐字引言",
       "sourceCheckedDate": "2026-12-23",
       "reviewedAt": "2026-12-23",
-      "relatedByCity": [],
+      "relatedByCity": [
+        "public-art-2026-12-25-01",
+        "public-art-2026-12-25-02",
+        "public-art-2026-12-25-03",
+        "public-art-2026-12-25-04",
+        "public-art-2026-12-25-05",
+        "public-art-2026-12-25-07",
+        "public-art-2026-12-25-10"
+      ],
       "applicationFee": "未公開",
       "id": "competition-2026-12-23-01",
       "name": "01｜Denver Public Art｜Denver Police District 6 外牆雕塑 RFQ",
