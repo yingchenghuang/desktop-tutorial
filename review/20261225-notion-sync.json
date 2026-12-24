@@ -1,0 +1,732 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T22:06:16.823Z",
+  "counts": {
+    "publicArt": 20,
+    "configuration": [
+      10,
+      5,
+      5
+    ],
+    "competitions": 5,
+    "exhibitions": 5
+  },
+  "notionCount": [
+    {
+      "類別": "作品/展覽",
+      "層級": "動態情報層",
+      "count": 10,
+      "uniqueKeys": 10
+    },
+    {
+      "類別": "作品/展覽",
+      "層級": "經典檔案庫",
+      "count": 10,
+      "uniqueKeys": 10
+    },
+    {
+      "類別": "公開徵件",
+      "層級": "競圖資料庫",
+      "count": 5,
+      "uniqueKeys": 5
+    },
+    {
+      "類別": "國際展覽",
+      "層級": "全球重要展覽",
+      "count": 5,
+      "uniqueKeys": 5
+    }
+  ],
+  "notionReadback": [
+    {
+      "id": "44034a20-271a-81b8-bf8d-dd7d037455b2",
+      "url": "https://app.notion.com/p/44034a20271a81b8bf8ddd7d037455b2?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://d32q37k5f6yh2c.cloudfront.net/media/38/386d04ddbd33db048de7c3c29665b423"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "01｜David Farquharson｜All Twisty",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-81fc-ad8d-dc9cd26916df",
+      "url": "https://app.notion.com/p/44034a20271a81fcad8ddc9cd26916df?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://dpa.whirlihost.com/admin/media/collectiveaccess/images/3/5/62863_ca_object_representations_media_3556_original.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "02｜Jamie Pawlus｜Signs of Life",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-813b-bf38-e59c5cff0c13",
+      "url": "https://app.notion.com/p/44034a20271a813bbf38e59c5cff0c13?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://d32q37k5f6yh2c.cloudfront.net/media/6c/6cdadb7d4c376458db7f47dcf86b9cbd"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "03｜Los Gatos Locos｜Sign of the Times",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-8183-8fcf-d1514932e812",
+      "url": "https://app.notion.com/p/44034a20271a81838fcfd1514932e812?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://d32q37k5f6yh2c.cloudfront.net/media/8d/8d85f32ef4967f0c6b7ce04afb7722e0"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "04｜Maureen Hearty｜Habitats",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-81ae-ba0b-fe9285e80cef",
+      "url": "https://app.notion.com/p/44034a20271a81aeba0bfe9285e80cef?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://dpa.whirlihost.com/admin/media/collectiveaccess/images/3/5/17396_ca_object_representations_media_3589_original.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "05｜forma studio（Karen Kitayama、Sixto Cordero）｜Thread of Words",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-813d-8773-eaeeb3cd0ba5",
+      "url": "https://app.notion.com/p/44034a20271a813d8773eaeeb3cd0ba5?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://apps.weber.edu/wsuimages/WSUToday/2026/STORY%20102226%20Dumke%20Arts%20Plaza%20-%20elparo%2016.png"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "06｜elparo｜La Vrille",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-8172-a04d-d7bbf1583b18",
+      "url": "https://app.notion.com/p/44034a20271a8172a04dd7bbf1583b18?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://d32q37k5f6yh2c.cloudfront.net/media/4f/4fa394c5804af6c4bc0f89fffaed0520"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "07｜Maureen Hearty｜Kissing Birds",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-81eb-b56b-c9f576746bac",
+      "url": "https://app.notion.com/p/44034a20271a81ebb56bc9f576746bac?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://api.aucklandpublicart.com/records/images/xlarge/122/28b80b704e3cd0ec0f404999f1857b74c2deedfd.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "08｜Lonnie Hutchinson｜I Love You / Aroha atu, Aroha mai",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-8178-8cbe-c3c192cdfb5f",
+      "url": "https://app.notion.com/p/44034a20271a81788cbec3c192cdfb5f?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://api.aucklandpublicart.com/records/images/xlarge/146/fda7f4f9bf78f5b385c355514c3d8ca5393a3d5f.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "09｜Seung Yul Oh、Virtualight Limited｜Drop a Loop",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-818c-8686-f01184920990",
+      "url": "https://app.notion.com/p/44034a20271a818c8686f01184920990?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://d32q37k5f6yh2c.cloudfront.net/media/2b/2b5e286e5d83bf24a5659a042bc9931a"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "10｜Annette Coleman｜Celestial Dream Machine",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-815e-a381-db9f2c453e99",
+      "url": "https://app.notion.com/p/44034a20271a815ea381db9f2c453e99?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://media.artangel.org.uk/images/1996ec_07.2e16d0ba.fill-2000x500.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "11｜Gabriel Orozco｜Empty Club",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-81b8-9b07-d67d959eb284",
+      "url": "https://app.notion.com/p/44034a20271a81b89b07d67d959eb284?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://media.artangel.org.uk/images/1995rtcz_03.2e16d0ba.fill-2000x500.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "12｜Tatsuo Miyajima（宮島達男）｜Running Time / Clear Zero",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-81c9-9cba-d750d4138a87",
+      "url": "https://app.notion.com/p/44034a20271a81c99cbad750d4138a87?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://media.artangel.org.uk/images/1999tvl_01.width-2000.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "13｜John Berger、Simon McBurney｜The Vertical Line",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-816e-b0ca-f54375401cd4",
+      "url": "https://app.notion.com/p/44034a20271a816eb0caf54375401cd4?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://media.artangel.org.uk/images/2002aaooub_01.2e16d0ba.fill-2000x500.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "14｜Richard Wentworth｜An Area of Outstanding Unnatural Beauty",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-818d-b233-fe5f760145c9",
+      "url": "https://app.notion.com/p/44034a20271a818db233fe5f760145c9?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://media.artangel.org.uk/images/2009ms_03.width-2000.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "15｜Charles LeDray｜Mens Suits",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-8173-96c9-ccdd124600b8",
+      "url": "https://app.notion.com/p/44034a20271a817396c9ccdd124600b8?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://media.artangel.org.uk/images/1992ff_01.2e16d0ba.fill-2000x500.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "16｜Hans Peter Kuhn｜Five Floors",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-81bd-b15e-e1d9a2157580",
+      "url": "https://app.notion.com/p/44034a20271a81bdb15ee1d9a2157580?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://bildhauerei-in-berlin.de/wp-content/uploads/ea0b52bb-8af0-457b-b101-2260a1e2bcb3.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "17｜Manfred Hodapp｜Gruppe 1984",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-81a7-8750-c2baff4d76c6",
+      "url": "https://app.notion.com/p/44034a20271a81a78750c2baff4d76c6?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://bildhauerei-in-berlin.de/wp-content/uploads/d1765358-f49e-471e-8175-a87b37cfa8b9.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "18｜Erich Wiesner｜Konstellation",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-811c-85cb-c35ac85a9f71",
+      "url": "https://app.notion.com/p/44034a20271a811c85cbc35ac85a9f71?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://bildhauerei-in-berlin.de/wp-content/uploads/eccf5c0c-e544-442e-8049-f8454cf21d96-scaled.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "19｜Klaus Duschat｜Eisentirade",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-8121-bd61-c2d2de25a2ff",
+      "url": "https://app.notion.com/p/44034a20271a8121bd61c2d2de25a2ff?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://bildhauerei-in-berlin.de/wp-content/uploads/9eda3f06-15ad-4004-8908-9c85151c9c9b-scaled.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "20｜Eckart Haisch｜Ramificazioni-Verzweigungen",
+      "category": "作品/展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-8101-b29c-d89ec685fde6",
+      "url": "https://app.notion.com/p/44034a20271a8101b29cd89ec685fde6?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://denverpublicart.org/wp-content/uploads/2026/12/Screenshot-2026-12-22-164213-1024x371.png"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "01｜Denver Arts & Venues｜Sloan’s Lake Boat House Sculptural Art RFQ",
+      "category": "公開徵件",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-8176-b09c-d4457af941af",
+      "url": "https://app.notion.com/p/44034a20271a8176b09cd4457af941af?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://fefd83e78feb06a4f1a7.b-cdn.net/wp-content/uploads/Woodland-Img-for-website.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "02｜Orleans House Gallery（Richmond and Wandsworth）｜Woodland Friendship Space",
+      "category": "公開徵件",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-81a3-a27b-e8f2ff4adec8",
+      "url": "https://app.notion.com/p/44034a20271a81a3a27be8f2ff4adec8?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://americanjazzmuseum.org/_astro/620bccf102b2b91329f59b3f-the-blue-room.BcC7rN6S_I3vEA.webp"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "03｜City of Kansas City／American Jazz Museum｜American Jazz Museum Blue Room Mural",
+      "category": "公開徵件",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-8195-b7c8-f2970db5d671",
+      "url": "https://app.notion.com/p/44034a20271a8195b7c8f2970db5d671?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://apps.weber.edu/wsuimages/shawgallery/092722%20Dumke%20Arts%20Plaza%2015.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "04｜Weber State University／City of Ogden｜2027 Dumke Arts Plaza Temporary Outdoor Public Art",
+      "category": "公開徵件",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-81e6-a7a6-fe9a7a70708c",
+      "url": "https://app.notion.com/p/44034a20271a81e6a7a6fe9a7a70708c?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://artist.callforentry.org/fair_plans/18655.jpeg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "05｜City of Greeley Public Art Program｜Calabaza Park Public Art",
+      "category": "公開徵件",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-8118-afe6-e6f2b1f1e9ca",
+      "url": "https://app.notion.com/p/44034a20271a8118afe6e6f2b1f1e9ca?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-pontonegallery/usr/images/exhibitions/group_images_override/206/lago-di-braies-evening-2024-oil-on-canvas-101.6-x-101.6-cm-40-x-40-in-.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "01｜多位藝術家｜The Winter Show",
+      "category": "國際展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-8116-ac7b-c9196dd56d12",
+      "url": "https://app.notion.com/p/44034a20271a8116ac7bc9196dd56d12?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://goodman-gallery.com/_next/image?url=https%3A%2F%2Fd32637ifygiesu.cloudfront.net%2Fexhibitions%2Fgoodman-gallery-60th-anniversary-how-to-live-together%2Fgoodman-gallery-60th-anniversary-how-to-live-together-hero-desktop-image-853.jpg&w=3072&q=75"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "02｜多位藝術家｜How to Live Together",
+      "category": "國際展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-8160-b93d-c4df358e1a3a",
+      "url": "https://app.notion.com/p/44034a20271a8160b93dc4df358e1a3a?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://prcdn.freetls.fastly.net/release_image/99560/39/99560-39-06e03e21175bf5bed74a75ceea288c10-3570x2675.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "03｜NEUNOA、Masaya Nakayama、Alex Kukai Shinohara｜UNFIXED",
+      "category": "國際展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-814b-b51d-d8906b28dfdf",
+      "url": "https://app.notion.com/p/44034a20271a814bb51dd8906b28dfdf?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://cdn.artcld.com/img/w_320%2Ch_320%2Cc_fit/d6zyovd1pb0lx7unkn73.png"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "04｜Peter Mayer、Parvaze Ahmad｜A Common Thread",
+      "category": "國際展覽",
+      "fetchSuccess": true
+    },
+    {
+      "id": "44034a20-271a-811e-873f-c16ab7761000",
+      "url": "https://app.notion.com/p/44034a20271a811e873fc16ab7761000?pvs=204",
+      "cover": {
+        "type": "external",
+        "external": {
+          "url": "https://static-assets.artlogic.net/w_2000,h_2000,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0773/usr/images/exhibitions/hero_image/items/98/9864a5687cd34840b85b6b1fa5d3e949/si-lewen_kumamoto_1987_unframed.jpg"
+        }
+      },
+      "coverKeys": [
+        "cover"
+      ],
+      "nativeImage": true,
+      "photo": true,
+      "classicImage": true,
+      "title": "05｜Si Lewen｜Power of Art",
+      "category": "國際展覽",
+      "fetchSuccess": true
+    }
+  ],
+  "newDedupeKeys": [
+    "work:https://denverpublicart.org/public-arts/all-twisty/",
+    "work:https://denverpublicart.org/public-arts/signs-of-life/",
+    "work:https://denverpublicart.org/public-arts/sign-of-the-times/",
+    "work:https://denverpublicart.org/public-arts/habitats/",
+    "work:https://denverpublicart.org/public-arts/thread-of-words/",
+    "work:https://www.weber.edu/WSUToday/elparo-wooden-sculpture-dumke-arts-plaza.html",
+    "work:https://denverpublicart.org/public-arts/kissing-birds/",
+    "work:https://www.aucklandpublicart.com/artworks/3918",
+    "work:https://www.aucklandpublicart.com/artworks/4001",
+    "work:https://denverpublicart.org/public-arts/celestial-dream-machine/",
+    "work:https://www.artangel.org.uk/project/empty-club/",
+    "work:https://www.artangel.org.uk/project/running-time-clear-zero/",
+    "work:https://www.artangel.org.uk/project/the-vertical-line/",
+    "work:https://www.artangel.org.uk/project/an-area-of-outstanding-unnatural-beauty/",
+    "work:https://www.artangel.org.uk/project/mens-suits/",
+    "work:https://www.artangel.org.uk/project/five-floors/",
+    "work:https://bildhauerei-in-berlin.de/bildwerk/gruppe-1984-5724/",
+    "work:https://bildhauerei-in-berlin.de/bildwerk/konstellation-5351/",
+    "work:https://bildhauerei-in-berlin.de/bildwerk/eisentirade-5617/",
+    "work:https://bildhauerei-in-berlin.de/bildwerk/ramificazioni-verzweigungen-4843/",
+    "opportunity:sloans-lake-boathouse-2027",
+    "opportunity:orleans-woodland-friendship-space-2027",
+    "opportunity:kc-blue-room-mural-2027",
+    "opportunity:dumke-oct2027-apr2028-18444",
+    "opportunity:greeley-calabaza-park-2027",
+    "exhibition:the-winter-show",
+    "exhibition:how-to-live-together",
+    "exhibition:unfixed",
+    "exhibition:a-common-thread",
+    "exhibition:si-lewen-power-of-art"
+  ],
+  "newDedupeDuplicates": 0,
+  "activeCompetitionCount": 75,
+  "activeCompetitionDuplicates": 0,
+  "expiredActive": [],
+  "deadlineInvalid": [],
+  "timezoneOffsetMismatches": [
+    {
+      "id": "competition-2026-11-11-05",
+      "valid": true,
+      "same": false,
+      "offset": "-07:00",
+      "deadline": "2027-01-15T23:59:00-06:00",
+      "timezone": "America/Edmonton",
+      "expired": false
+    },
+    {
+      "id": "competition-2026-11-11-02",
+      "valid": true,
+      "same": false,
+      "offset": "-08:00",
+      "deadline": "2027-01-11T23:59:59-07:00",
+      "timezone": "America/Vancouver",
+      "expired": false
+    }
+  ],
+  "missingCityKeywords": [],
+  "sourceStatus": "入口巡查28站；正文與個案更新仍須逐件確認",
+  "browserVerification": "待本次提交後進行",
+  "historicalPendingArtDates": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-24"
+  ],
+  "exhibitionPendingDates": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+  ]
+}

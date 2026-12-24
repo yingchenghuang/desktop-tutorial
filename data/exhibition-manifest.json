@@ -1,6 +1,6 @@
 {
-  "version": "20261220-maintenance-r167",
-  "generatedAt": "2026-12-20T05:04:16+08:00",
+  "version": "20261225-daily-r173",
+  "generatedAt": "2026-12-24T22:06:16.823Z",
   "files": [
     "exhibitions.json",
     "exhibitions-galleriesnow-backfill-20261119-01.json",
@@ -14,19 +14,20 @@
     "exhibitions-galleriesnow-20261122.json",
     "exhibitions-galleriesnow-20261123.json",
     "exhibitions-galleriesnow-20261201.json",
-    "exhibitions-galleriesnow-20261202.json"
+    "exhibitions-galleriesnow-20261202.json",
+    "exhibitions-galleriesnow-20261225.json"
   ],
   "dailyTarget": 5,
-  "totalEntries": 294,
-  "addedToday": 0,
-  "officialSourceEntries": 68,
-  "imageEntries": 75,
-  "note": "最新完整展覽日期仍為2026-12-02；2026-12-20新增0/5，未宣稱完成。pendingDates待補。",
+  "totalEntries": 299,
+  "addedToday": 5,
+  "officialSourceEntries": 73,
+  "imageEntries": 80,
+  "note": "2026-12-25新收錄5檔國際展覽，主辦方展期已核對；歷史未補日期保留。圖片直接連結，完整卡片及詳情待部署回讀。",
   "weeklyTarget": 5,
   "backfilledEntries": 209,
   "backfillSourcePeriod": "2026-11-03 至 2026-11-10",
-  "sourceCheckedDate": "2026-12-13",
-  "imageSourceEntries": 224,
+  "sourceCheckedDate": "2026-12-25",
+  "imageSourceEntries": 229,
   "linkedImageEntries": 219,
   "sourcePendingEntries": 10,
   "pendingDates": [
@@ -54,6 +55,10 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
   ]
 }
