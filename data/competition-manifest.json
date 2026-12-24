@@ -1,13 +1,17 @@
 {
-  "version": "20261223-daily-r169",
-  "generatedAt": "2026-12-23T05:03:29+08:00",
-  "activeEntries": 71,
+  "version": "20261225-competitions-r171",
+  "generatedAt": "2026-12-24T21:55:35.565Z",
+  "activeEntries": 75,
   "addedToday": 5,
-  "expiredRemoved": 3,
+  "expiredRemoved": 1,
   "expiredRemovedIds": [
-    "competition-2026-11-18-04",
-    "competition-2026-11-16-01",
-    "competition-2026-12-02-03"
+    "competition-2026-11-18-05"
   ],
-  "note": "2026-12-23新增5則，保留所有未截止項，依實際截止瞬間移除3個已逾期項。"
+  "note": "2026-12-25新增5則；保留70則未截止舊案，移出1則已截止案並保存完整歷史。公共藝術與展覽另行補齊。",
+  "addedThisRun": 5,
+  "date": "2026-12-25",
+  "total": 75,
+  "updated": "2026-12-25",
+  "duplicateRemoved": 0,
+  "duplicateRemovedIds": []
 }

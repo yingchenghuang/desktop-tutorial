@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-25",
+  "counts": {
+    "added": 5,
+    "retained": 70,
+    "expired": 1,
+    "active": 75
+  },
+  "newKeys": [
+    "opportunity:sloans-lake-boathouse-2027",
+    "opportunity:orleans-woodland-friendship-space-2027",
+    "opportunity:kc-blue-room-mural-2027",
+    "opportunity:dumke-oct2027-apr2028-18444",
+    "opportunity:greeley-calabaza-park-2027"
+  ],
+  "notionCreated": [
+    {
+      "id": "44034a20-271a-8101-b29c-d89ec685fde6",
+      "url": "https://app.notion.com/p/44034a20271a8101b29cd89ec685fde6?pvs=204"
+    },
+    {
+      "id": "44034a20-271a-8176-b09c-d4457af941af",
+      "url": "https://app.notion.com/p/44034a20271a8176b09cd4457af941af?pvs=204"
+    },
+    {
+      "id": "44034a20-271a-81a3-a27b-e8f2ff4adec8",
+      "url": "https://app.notion.com/p/44034a20271a81a3a27be8f2ff4adec8?pvs=204"
+    },
+    {
+      "id": "44034a20-271a-8195-b7c8-f2970db5d671",
+      "url": "https://app.notion.com/p/44034a20271a8195b7c8f2970db5d671?pvs=204"
+    },
+    {
+      "id": "44034a20-271a-81e6-a7a6-fe9a7a70708c",
+      "url": "https://app.notion.com/p/44034a20271a81e6a7a6fe9a7a70708c?pvs=204"
+    }
+  ],
+  "note": "新徵件官方簡章與圖片來源已回讀；前台與Notion逐頁回讀尚待驗收。"
+}
